@@ -1,0 +1,268 @@
+f@charset "euc-kr"";
+/* CSS Document */
+
+/* Float bug */
+.clearfix:after{
+             content: ".";
+             display: block;
+             height: 0;
+             clear: both;
+             visibility: hidden;
+}
+
+.clearfix{
+             display: inline-block;
+}
+
+/* Hides from IE-mac \*/
+
+* html .clearfix{
+             height: 1%;
+}
+
+/* cl_board 공통스타일 */
+img	{border:0;}
+ul	{padding:0; margin:0; list-style:none;}
+ul li	{padding:0; margin:0; list-style:none;}
+form	{padding:0; margin:0;}
+
+.color1{
+	color:#555555;
+	font-weight:bold;
+}
+.color2{
+	font-weight:bold;
+}
+.color3{
+	font:10px;
+	font-style:Tahoma;
+}
+.color4{
+	font:10px;
+	color:#0082bb;
+}
+.color5{
+	font:9px;
+	color:#747474;
+	font-style:Tahoma;
+}
+
+
+/*입력요소에 포커스가 갔을때 노란색으로 표시*/
+put: focus {background-color:yellow;}
+
+/* Float bug */
+
+/* 링크 점선 없애주기*/
+a	{selector-dummy: expression(this.hideFocus=true);}
+
+a	{text-decoration:none; color:#333;  }
+a:hover	{text-decoration:none; }
+
+/* 공통요소 */
+img	{border:none;}
+.hide	{display:none;}
+.float_left	{float:left; }
+.float_right	{float:right; }
+.align_center	{text-align:center; }
+.align_right	{text-align:right; }
+.pad_left	{padding-left:20px; }
+.point	{color:#cc0000;}
+.middle	{vertical-align:middle;}
+.border_none	{border:none;}
+.small_font	{font-size:11px;}
+.png24 	{tmp:expression(setPng24(this));}
+.ht	{float:left; margin-top:3px;}
+
+/* 레이아웃 */
+
+/*게시판관련요소*/
+
+/* 테이블 관련 */
+
+table{
+	margin:auto;
+	color:#666;
+	font-size:12px;
+}
+
+/* bo_board.php */
+
+#loadingBar{
+	background-color:#FFF;
+	display:none;
+	position:absolute;
+	border:1px solid Gray;
+}
+
+#divDelete{
+	 display:none;
+	 position:absolute;
+}
+
+#subContent table{
+	font-size:12px;
+}
+
+.sum_img{
+	width:130px;
+	border:1px solid #ddd;
+	padding:2px;
+}
+.sum_img:hover{
+	border:3px solid #0082bb;
+	padding:0;
+}
+
+
+/* 로그인 폼 */
+#bo_pass{
+	width:100%;
+	text-align:center;
+	vertical-align:middle;
+
+}
+.pass{
+	margin:70px auto 0 auto;
+	width:100%;
+	border-collapse:collapse;
+}
+.bgT{
+	width:100%;
+	height:35px;
+	text-align:right;
+	font-size:1px;
+}
+*html .bgT{
+	height:35px;
+	font-size:1px;
+	background-image:none;filter:progid:DXImageTransform.Microsoft.AlphaImageLoader(src='images/passT.png', sizingMethod='crop');
+}
+.bgT img{
+	 cursor:pointer;
+	 position:relative;
+}
+.bg_bg{
+	width:100%;
+}
+*html .bg{
+	background-image:none;filter:progid:DXImageTransform.Microsoft.AlphaImageLoader(src='images/passM.png', sizingMethod='scale');
+}
+.bg_body{
+	padding:0 40px 0 30px;
+}
+.message{
+	margin:20px 0;
+	padding:10px 5px;
+	border-top:1px solid #ddd;
+	border-bottom:1px solid #ddd;
+	color:#666;
+	font-size:12px;
+}
+.confirm{
+	padding-bottom:10px;
+}
+.passInput{
+	margin-right:5px;
+	border:none;
+	background-color:#f0f0f0;
+	width:250px;
+	vertical-align:middle;
+}
+.passInput_bt{
+	border:none;
+	vertical-align:middle;
+}
+.confirm img{
+	cursor:pointer;
+	vertical-align:middle;
+}
+.bgB{
+	width:100%;
+	height:25px;
+}
+*html .bgB{
+	background-image:none;filter:progid:DXImageTransform.Microsoft.AlphaImageLoader(src='images/passB.png', sizingMethod='crop');
+}
+
+
+#divAddDelete{
+	display:none;
+	position:absolute;
+	left:400;
+	top:550;
+	font-size:14px;
+}
+.passCm{
+	width:235px;
+}
+
+
+
+
+
+
+
+
+.bgCm{
+	width:235px;
+	background:url(images/passCmM.png) repeat-y;
+}
+.bgCm_body{
+	padding:0 30px 0 20px;
+}
+.bgCmT{
+	height:35px;
+	background:url(images/passCmT.png) no-repeat;
+	font-size:1px;
+	text-align:right;
+}
+.bgCmT img{
+	cursor:pointer;
+	position:relative;
+}
+.bgCmB{
+	height:25px;
+	background:url(images/passCmB.png) no-repeat;
+}
+*html .bgCm{
+	background-image:none;filter:progid:DXImageTransform.Microsoft.AlphaImageLoader(src='images/passCmM.png', sizingMethod='scale');
+}
+*html .bgCmT{
+	background-image:none;filter:progid:DXImageTransform.Microsoft.AlphaImageLoader(src='images/passCmT.png', sizingMethod='crop');
+}
+*html .bgCmB{
+	background-image:none;filter:progid:DXImageTransform.Microsoft.AlphaImageLoader(src='images/passCmB.png', sizingMethod='crop');
+}
+.confirm2{
+	margin-top:10px;
+}
+.passInput2{
+	margin-right:5px;
+	width:125px;
+	border:none;
+	background-color:#f0f0f0;
+	vertical-align:middle;
+}
+.passInput2_bt{
+	border:none;
+	vertical-align:middle;
+}
+
+
+
+#cl_board_Wrap {
+	border:0;
+	text-align:center;
+	padding:0;
+	width:100% !important;
+}
+#cl_board_title_img {
+	border:0;
+	padding:0;
+	display:inline-block;
+}
+#cl_board_main tbody td {
+	vertical-align:top;
+	text-align:center;
+}
