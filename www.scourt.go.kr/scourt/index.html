@@ -1,0 +1,640 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html lang="ko">
+
+<!-- Mirrored from www.scourt.go.kr/scourt/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 02 Dec 2025 16:27:14 GMT -->
+<head>
+<meta charset="euc-kr">
+<title>대한민국 법원</title>
+  <meta http-equiv="Content-Type" content="text/html; charset=euc-kr" />
+  <meta name="google-site-verification" content="1bNNMAl9C1ahb6Rj6scXaSdoD5ndOEGFRf5LU9h6PHg" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=yes, target-densitydpi=medium-dpi"/>
+ <link rel="shortcut icon" href="common/images/favicon.ico" type="image/x-icon" />
+  <link rel="stylesheet" type="text/css" href="common/css/reset.css">
+  <link rel="stylesheet" type="text/css" href="common/css/layout.css">
+  
+  <script type="text/javascript" src="common/js/jquery.js"></script>
+  <script type="text/javascript" src="common/js/basic.js"></script>
+  <script type="text/javascript" src="../js/portal/common.js"></script>  
+  
+  
+<!--[if lt IE9]<!-->
+  <script src="common/js/respond.min.js"></script>
+  <!--<![endif]-->
+</head>
+<body>
+
+<!-- back -->
+	<div class="back"></div>
+<!-- // back -->
+
+<!-- header  -->
+<div class="headerOut">
+	<div class="header">
+		<div class="logo"><h1><img src="common/images/logo.png" alt="대한민국법원로고"></h1></div>
+		<div class="search">
+			<label for="search">통합검색</label>
+			<form name="searchForm_top" method="post" action="../../external.html?link=https://www.scourt.go.kr/search/total/TotalSearch.work" onsubmit="return false;">
+			<input type="hidden" name="searchWord" value="<c:out value='${param.searchWord}'/>">
+			<input type="hidden" name="section" value="<c:out value='${param.section}'/>">
+			<input type="hidden" name="search_kind" value="<c:out value='${param.search_kind}'/>">
+			<input type="hidden" name="pg" value="<c:out value='${param.pg}'/>">
+				
+			<input type="text" class="searchInput" id="search" name="dpWord" title="검색어 입력" onkeypress="fn_keywordSearch_top()">
+			</form>
+<!-- 			<a href="javascript:;" class="searchBtn" alt="검색">검색</a> -->
+		</div>
+		<div class="util">
+			<a href="javascript:search_top(0, 0);" class="searchicon"><span class="hide">검색</span></a>
+			<a href="../../external.html?link=http://eng.scourt.go.kr/" target="_blank" title="영문홈페이지(새창)">English</a>
+			<span class="split">|</span>
+			<a href="javascript:;" class="layerBtn">Sitemap</a>
+		</div>
+		<div class="util2">
+			<a href="../../external.html?link=http://eng.scourt.go.kr/" target="_blank" title="영문홈페이지(새창)">English</a>
+		</div>
+	</div>
+</div>
+<!-- //header -->
+		<div class="navibox" style="display:none">
+			<div class="home">대한민국법원</div>
+			<div class="midNavi"><span>></span>메인</div>				
+		</div>	
+<!-- Sitemap -->
+<div id="layer1" class="layer unVis">
+	<div class="layerHeader">
+		<span class="tit"> Sitemap</span>
+		
+	</div>
+	<div class="layerCon">
+		
+		<!--  Tab -->
+		<div class="tab">
+			<ul class="tabTitle">
+				<li class="tab1 active first"><a href="# return false;" title="선택됨">대국민서비스</a></li>
+				<li class="tab2"><a href="# return false;">대법원</a></li>
+				<li class="tab3"><a href="# return false;">각급법원</a></li>
+				<li class="tab4"><a href="# return false;">사법부 소개</a></li>
+			</ul>
+			
+			<!--  tabContents -->
+			<div class="tabContents">
+				<!-- tab1 -->
+				<h2><span class="hide">대국민서비스</span></h2>
+				<div id="tab1" class="tabContent active">
+					
+					<!-- Portal menu allMenu -->
+					<div class="allMenu">
+						<ul class="dep1">
+							<h3><span class="hide">소식</span></h3>
+							<li><a>소식</a>
+								<ul class="dep2">
+									<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/news/NewsListAction.work?gubun=3" >새소식</a></li>
+									<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/media/MediaActivityListAction.work?gubun=720">포토뉴스</a></li>
+									<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/dcboard/DcNewsListAction.work">전국법원소식</a></li>
+									<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/news/NewsListAction.work?gubun=6">보도자료/언론보도 해명</a></li>
+									<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/news/ExchangeListAction.work?gubun=18">사법교류</a></li>
+									<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/news/NewsListAction.work?gubun=5">법원동정</a></li>
+									<li class="last"><a href="../../external.html?link=https://www.scourt.go.kr/portal/gongbo/PeopleList.work?gubun=1">법원공보</a></li>
+									<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/newsletter/NewsLetterList.work?gubun=730">뉴스레터</a></li>
+									<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/news/NewsListAction.work?gubun=740" >법원소식지</a></li>
+									<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/emailclub/EmailClubWrite.work">이메일클럽</a></li>
+								</ul>
+							</li>
+							<h3><span class="hide">판결</span></h3>
+							<li><a>판결</a>
+								<ul class="dep2">
+									<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/dcboard/DcNewsListAction.work?gubun=44">전국법원주요판결</a></li>
+									<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/news/NewsListAction.work?gubun=4&amp;type=5">판례속보</a></li>
+									<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/news/NewsListAction.work?gubun=2">언론보도판결</a></li>
+								</ul>
+							</li>
+							<h3><span class="hide">공고</span></h3>
+							<li><a>공고</a>
+								<ul class="dep2">
+									<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/notice/BiddingListAction.work?gubun=101">계약입찰공고</a></li>
+									<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/legislation/LegislationList.work?gubun=1">입법예고</a></li>
+									<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/notice/disclose/disclose.jsp">공시송달</a></li>
+									<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/notice/bisong/bisong.jsp">가사비송</a></li>
+									<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/notice/insolvency/insolvency.jsp">회생·파산</a></li>
+									<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/notice/innocence/innocence.jsp">무죄판결공시</a></li>
+									<li><a class="mPlus">형사공탁</a>
+										<ul class="dep3">
+											<li><a href="../../external.html?link=https://ekt.scourt.go.kr/pjg/index.on?m=PJG173M06" target="_blank">형사공탁 공고</a></li>
+											<li><a href="../../external.html?link=https://ekt.scourt.go.kr/pjg/index.on?m=PJG172M08" target="_blank">형사공탁 이용안내</a></li>
+										</ul>
+									</li>
+									<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/notice/securities/securities.jsp">증권관련집단소송</a></li>
+									<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/notice/declaration/declaration.jsp">공시최고·제권판결</a></li>
+									<li><a href="../../external.html?link=https://ekt.scourt.go.kr/pjg/index.on?m=PJG173M04" target="_blank">국고귀속예정 공탁사건</a></li>
+									<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/notice/BiddingGuide.work">법원보관금조회 안내</a></li>
+									<li><a class="mPlus">회생회사 M&amp;A안내</a>
+										<ul class="dep3">
+											<li><a href="../portal/notice/mna/guide/index.html">M&amp;A 문의안내</a></li>
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/notice/mainfo/MaSearch.work">업종별 회사검색</a></li>
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/notice/mainfo/MaNoticeList.work">공고 게시판</a></li>
+										</ul>
+									</li>
+									<li class="last"><a class="mPlus">회생·파산 자산 매각안내</a>
+										<ul class="dep3">
+											<li><a href="../portal/notice/mnasell/guide/index.html">부동산매각문의 안내</a></li>
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/notice/realestate/RealNoticeList.work">공고 게시판</a></li>
+										</ul>
+									</li>
+									<li><a class="mPlus">대법원 공직자윤리위원회</a>
+										<ul class="dep3">
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/news/NewsListAction.work?gubun=961">취업심사결과 공개</a></li>
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/news/NewsListAction.work?gubun=962">업무취급승인 등 심사결과공개</a></li>
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/news/NewsListAction.work?gubun=963">취업이력공시</a></li>
+										</ul>
+									</li>
+								</ul>
+							</li>
+							<h3><span class="hide">정보</span></h3>
+							<li><a>정보</a>
+								<ul class="dep2">
+									<li><a class="mPlus">사건검색</a>
+										<ul class="dep3">
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/information/events/search/search.jsp">나의 사건검색</a></li>
+											<li><a href="../portal/information/event/guide/index.html">사건구분안내</a></li>
+											<li><a href="../portal/information/event/ars/index.html">ARS안내</a></li>
+										</ul>
+									</li>
+									<li><a href="../../external.html?link=https://ekt.scourt.go.kr/pjg/index.on?m=PJG173M01" target="_blank">공탁사건검색</a></li>
+									<li><a href="../../external.html?link=https://portal.scourt.go.kr/pgp/index.on?m=PGP201M01A&amp;l=Y&amp;c=300" target="_blank">판결서사본 제공신청</a></li>
+									<li><a href="../../external.html?link=https://portal.scourt.go.kr/pgp/index.on?m=PGP202M01&amp;l=Y&amp;c=400" target="_blank">판결서 인터넷열람</a></li>
+									<li><a href="../../external.html?link=https://portal.scourt.go.kr/pgp/index.on?m=PGP204M01&amp;l=N&amp;c=200" target="_blank">판결서 방문열람</a></li>
+									<li class="last"><a href="../../external.html?link=https://portal.scourt.go.kr/pgp/index.on?m=PGP441M01&amp;l=N&amp;c=900" target="_blank">사법통계</a></li>
+									<li><a href="../../external.html?link=https://portal.scourt.go.kr/pgp/index.on?m=PGP431M01&amp;l=N&amp;c=900" target="_blank">최근법령정보</a></li>
+									<li><a class="mPlus">개인정보파일</a>
+										<ul class="dep3">
+											<li><a href="../portal/information/privacy/info/index.html">개인정보 열람안내</a></li>
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/dcboard/DcNewsListAction.work?gubun=55">개인정보파일 목록 검색</a></li>
+										</ul>
+									</li>
+									<li><a class="mPlus">예산집행실명정보</a>
+										<ul class="dep3">
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/dbbs/DBBSList.work?gubun=2">예산집행 실명제 현황</a></li>
+										</ul>
+									</li>
+									<li><a href="../../external.html?link=https://www.scourt.go.kr/region/location/RegionSearchListAction.work">전국법원·등기소정보</a>
+										<ul class="dep3">
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/region/location/RegionSearchListAction.work">관할법원 찾기</a></li>
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/region/location/RegionLocationListAction.work">각급법원 안내</a></li>
+											<li><a href="../../external.html?link=https://iros.scourt.go.kr/" target="_blank" title="인터넷등기소(새창)">등기소정보</a></li>
+										</ul>
+									</li>									
+									<li><a class="mPlus">관련사이트</a>
+										<ul class="dep3">
+											<li><a href="../portal/information/relatedsite/public/index.html">공공기관</a></li>
+											<li><a href="../portal/information/relatedsite/foreign/index.html">해외 법률관련</a></li>
+										</ul>
+									</li>
+								</ul>
+							</li>
+							<h3><span class="hide">참여</span></h3>
+							<li><a>참여</a>
+								<ul class="dep2">
+									<li><a class="mPlus">소통의 장</a>
+										<ul class="dep3">
+											<li><a href="../portal/commu/proposal/guide/index.html">안내</a></li>
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/advice/AdviceList.work">법원에 바란다</a></li>
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/budget1/BudgetMain.work?gubun=1">부조리신고센터</a></li>
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/budget1/LawsMain.work?gubun=2">불합리한 법령신고센터</a></li>
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/budget/BudgetMain.work">예산낭비신고센터</a></li>
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/improve/ImproveWrite.work?gubun=1">홈페이지 개선의견</a></li>
+										</ul>
+									</li>
+									<li><a href="../../external.html?link=https://portal.scourt.go.kr/pgp/index.on?m=PGP351M01&amp;l=N&amp;c=900" target="_blank">정보공개청구</a></li>
+									<li><a href="../../external.html?link=https://xn--3e0b39ycphhxbiwjool.kr/" target="_blank" title="새창">국민참여재판</a></li>
+									<li><a class="mPlus">행정심판청구</a>
+										<ul class="dep3">
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/aj/AJChk.work">행정심판 청구하기</a></li>
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/aj/AJDocMain.work">각종 신청하기</a></li>
+											<li><a href="../portal/commu/administration/guide/index.html">행정심판안내</a></li>
+											<li><a href="../portal/commu/administration/process/index.html">행정심판절차</a></li>
+											<li><a href="../portal/commu/administration/statut/index.html">행정심판법령</a></li>
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/news/NewsListAction.work?gubun=500">행정심판양식</a></li>
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/aj/AJMyMain.work">나의청구확인</a></li>
+										</ul>
+									</li>
+								</ul>
+							</li>
+							<h3><span class="hide">자료</span></h3>
+							<li class="last"><a>자료</a>
+								<ul class="dep2">
+									<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/media/MediaActivityListAction.work?gubun=708">홍보동영상</a></li>
+									<li><a href="../portal/pds/policy/index.html">정책홍보자료</a></li>
+									<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/news/NewsListAction.work?gubun=713">사법부 간행물</a></li>
+									<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/news/NewsListAction.work?gubun=707">법교육교재</a></li>
+									<li><a href="../portal/pds/foundation/index.html">사법발전재단자료</a></li>
+									<li class="last"><a class="mPlus">정책연구용역자료</a>
+										<ul class="dep3">
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/policy_service/manage/ManageListAction.work?gubun=1">연구수행관리</a></li>
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/policy_service/statistics/StatisticsListAction.work?gubun=1">통계</a></li>
+										</ul>
+									</li>
+									<li><a href="../../external.html?link=https://www.scourt.go.kr/portal/news/NewsListAction.work?gubun=719">사법연감</a></li>
+								</ul>
+							</li>
+						</ul>
+					</div>
+					<!-- //portal menu allMenu -->
+					
+				</div>
+				<!--  //tab1 -->
+				<!--  tab2 -->
+				<div id="tab2" class="tabContent">
+					
+				<h2><span class="hide">대법원</span></h2>
+					<!-- Supreme menu allMenu -->
+					<div class="allMenu">
+						<ul class="dep1">
+							<h3><span class="hide">재판</span></h3>
+							<li><a>재판</a>
+								<ul class="dep2">
+									<li><a class="mPlus">대법원 주요 재판 안내</a>
+										<ul class="dep3">
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/supreme/info/JpBoardListAction.work?gubun=1">선고</a></li>
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/supreme/info/JpBoardListAction.work?gubun=2">진행</a></li>
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/supreme/info/JpBoardListAction.work?gubun=3">변론</a></li>
+										</ul>
+									</li>
+									<li><a href="../../external.html?link=https://www.scourt.go.kr/supreme/news/NewsListAction2.work?gubun=4&amp;type=5">주요 판결</a></li>
+									<li><a class="mPlus">공개 변론</a>
+										<ul class="dep3">
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/supreme/media/MediaActivityListAction.work?gubun=710&amp;pageSize=9">동영상</a></li>
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/supreme/cases/CasesListAction.work">방청안내</a></li>
+										</ul>
+									</li>
+									<li><a href="../../external.html?link=https://www.scourt.go.kr/supreme/media/MediaActivityListAction.work?gubun=706&amp;pageSize=9">선고 영상</a></li>
+									<li><a class="mPlus">재판 절차</a>
+										<ul class="dep3">
+											<li><a href="../supreme/sup_deci/process/process01/index.html">상소절차 개요</a></li>
+											<li><a href="../supreme/sup_deci/process/process02/index.html">민사·행정·특허·가사</a></li>
+											<li><a href="../supreme/sup_deci/process/process03/index.html">형사</a></li>
+										</ul>
+									</li>
+								</ul>
+							</li>
+							<h3><span class="hide">소식</span></h3>
+							<li><a>소식</a>
+								<ul class="dep2">
+									<li><a class="mPlus">대법원</a>
+										<ul class="dep3">
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/supreme/news/NewsListAction.work?gubun=701">새소식</a></li>
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/supreme/media/MediaActivityListAction.work?gubun=715&amp;pageSize=9">포토뉴스</a></li>
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/supreme/news/NewsListAction.work?gubun=702">보도자료/언론보도해명</a></li>
+										</ul>
+									</li>
+									<li><a class="mPlus">대법원장</a>
+										<ul class="dep3">
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/supreme/news/NewsListAction.work?gubun=38">연설문</a></li>
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/supreme/info/justice/JusticeActivityListAction.work?gubun=1&amp;pageSize=9">동정</a></li>
+											<!--li><a href="/supreme/media/MediaActivityListAction.work?gubun=711&amp;pageSize=9">영상 자료</a></li-->
+										</ul>
+									</li>
+								</ul>
+							</li>
+							<h3><span class="hide">청사안내</span></h3>
+							<li><a>청사안내</a>
+								<ul class="dep2">
+									<li><a href="../supreme/building/overview/index.html">청사 소개</a></li>
+									<li><a href="../../external.html?link=https://www.scourt.go.kr/supreme/media/MediaActivityListAction.work?gubun=703&amp;pageSize=3">청사 갤러리</a></li>
+									<li><a href="../../external.html?link=http://museum.scourt.go.kr/" target="_blank">법원전시관</a></li>
+									<li><a href="../supreme/building/map/index.html">찾아오시는 길</a></li>
+									<li><a href="../supreme/building/security/index.html">보안검색</a></li>
+								</ul>
+							</li>
+							<h3><span class="hide">견학안내</span></h3>
+							<li><a>견학안내</a>
+								<ul class="dep2">
+									<li><a class="mPlus">대법원 단체견학 안내</a>
+										<ul class="dep3">
+											<li><a href="../supreme/building/tour/guide/index.html">단체견학안내</a></li>
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/supreme/groupvisit/GroupVisitCal.work">단체견학신청</a></li>
+										</ul>
+									</li>
+								</ul>
+							</li>
+						<h3><span class="hide">대법원소개</span></h3>
+							<li><a>대법원소개</a>
+								<ul class="dep2">
+									<li><a class="mPlus">대법원장</a>
+										<ul class="dep3">
+											<li><a href="../supreme/composition/chief/message/index.html">인사말</a></li>
+											<li><a href="../supreme/composition/chief/profile/index.html">약력</a></li>
+											<li><a href="../supreme/composition/chief/former/index.html">역대 대법원장</a></li>
+										</ul>
+									</li>
+									<li><a class="mPlus">대법관</a>
+										<ul class="dep3">
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/supreme/news/ChfJusticeListAction.work?gubun=705&amp;top=Y">대법관</a></li>
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/supreme/news/ChfJusticeListAction.work?gubun=705&amp;top=N">역대 대법관</a></li>
+										</ul>
+									</li>
+									<li><a href="../supreme/composition/history/index.html">대법원 역사</a></li>
+									<li><a class="mPlus">대법원 기능</a>
+										<ul class="dep3">
+											<li><a href="../supreme/composition/duty/duty01/index.html">재판</a></li>
+											<li><a href="../supreme/composition/duty/duty02/index.html">사법행정</a></li>
+										</ul>
+									</li>
+									<li><a href="../supreme/composition/cons/index.html">대법원의 구성</a></li>
+									<li><a class="mPlus">대법원의 기관</a>
+										<ul class="dep3">
+											<li><a href="../supreme/composition/admin/comp/index.html">법원행정처</a></li>
+											<li><a href="../supreme/composition/admin/training/index.html">사법연수원</a></li>
+											<li><a href="../supreme/composition/admin/jpri/index.html">사법정책연구원</a></li>
+											<li><a href="../supreme/composition/admin/teach/index.html">법원공무원교육원</a></li>
+											<li><a href="../supreme/composition/admin/lib/index.html">법원도서관</a></li>
+										</ul>
+									</li>
+								</ul>
+							</li>
+						<h3><span class="hide">사법정책자문위원회</span></h3>
+							<li><a>사법정책자문위원회</a>
+								<ul class="dep2">
+									<li><a class="mPlus">소개</a>
+										<ul class="dep3">
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/supreme/plcadv/plcadv01.jsp">사법정책자문위원회</a></li>
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/supreme/plcadv/plcadv02.jsp">위원장장 및 위원</a></li>
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/supreme/advisory/adv_0101.jsp">기존위원회(사법행정자문회의)</a></li>
+										</ul>
+									</li>
+									<li><a class="mPlus">소식</a>
+										<ul class="dep3">
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/supreme/news/NewsListAction2.work?gubun=911">공지사항</a></li>
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/supreme/news/NewsListAction2.work?gubun=912">보도자료</a></li>
+										</ul>
+									</li>
+									<li><a class="mPlus">정보</a>
+										<ul class="dep3">
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/supreme/news/NewsListAction2.work?gubun=913">회의자료</a></li>
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/supreme/news/NewsListAction2.work?gubun=914">회의결과</a></li>
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/supreme/plcadv/plcadv03.jsp">사법정책자문위원회 규칙</a></li>
+											<li><a href="../../external.html?link=https://www.scourt.go.kr/supreme/plcadv/plcadv04.jsp">사법정책자문위원회 운영세칙</a></li>
+										</ul>
+									</li>
+									<li class="last"><a href="../../external.html?link=https://www.scourt.go.kr/supreme/plcadv/plcadv.jsp">위원공간</a></li>
+								</ul>
+							</li>
+						</ul>
+					</div>
+					<!-- //Supreme menu allMenu -->
+					
+				</div>
+				<!--  //tab2 -->
+				<!--  tab3 -->
+				<div id="tab3" class="tabContent">
+				
+				<h2><span class="hide">각급법원</span></h2>
+					<!-- Each menu allMenu -->
+					<div class="allMenu">
+						
+						<ul class="dep1">
+							<li><a href="../../external.html?link=https://www.scourt.go.kr/region/location/RegionLocationListAction.work">각급법원 안내</a></li>
+							<li><a href="../../external.html?link=https://www.scourt.go.kr/region/organization/regionOrgan.jsp">조직도</a></li>
+							<li><a href="../../external.html?link=https://www.scourt.go.kr/region/location/RegionSearchListAction.work">관할법원 찾기</a></li>
+							<li><a href="../../external.html?link=https://iros.scourt.go.kr/" target="_blank">등기소찾기</a></li>
+						</ul>
+					</div>
+					<!-- //Each menu allMenu -->
+					
+				</div>
+				<!-- //tab3 -->
+				
+				<!--  tab4 -->
+				<div id="tab4" class="tabContent">
+				
+					<!-- Judiciary menu allMenu -->
+				<h2><span class="hide">사법부 소개</span></h2>
+					<div class="allMenu">
+						<h3><span class="hide">법원의 조직</span></h3>												
+						<ul class="dep1">
+							<li><a href="javascript:;">법원의 조직</a>
+								<ul class="dep2">
+			                    	<li><a href="../judiciary/organization/chart/index.html">개요</a></li>
+			                        <li><a href="../judiciary/organization/supreme/index.html">대법원</a></li>
+			                        <li><a href="../judiciary/organization/high/index.html">고등법원</a></li>
+			                        <li><a href="../judiciary/organization/district/index.html">지방법원</a></li>
+			                        <li><a href="../judiciary/organization/specialized/index.html">전문법원</a></li>
+			                        <li><a href="../judiciary/organization/affiliate/index.html">대법원의 기관</a></li>
+									<li><a href="../judiciary/organization/ci/index.html">사법부CI소개</a></li>
+								</ul>
+							</li>
+							<h3><span class="hide">법원의 구성원</span></h3>
+							<li><a href="javascript:;">법원의 구성원</a>
+								<ul class="dep2">
+			                    	<li><a href="../judiciary/member/judge/index.html">법관</a></li>
+			                        <li><a href="../judiciary/member/official/index.html">법원공무원</a></li>
+			                        <li><a href="../judiciary/member/researcher/index.html">재판연구원</a></li>
+			                        <li><a href="../judiciary/member/etc/index.html">기타법조직역</a></li>
+								</ul>
+							</li>
+							<h3><span class="hide">법원의 직무</span></h3>
+							<li><a href="javascript:;">법원의 직무</a>
+								<ul class="dep2">
+			                    	<li><a href="../judiciary/duty/civil/index.html">민사재판</a></li>
+			                        <li><a href="../judiciary/duty/criminal/index.html">형사재판</a></li>
+			                        <li><a href="../judiciary/duty/domestic/index.html">가사·소년·가정보호재판</a></li>
+			                        <li><a href="../judiciary/duty/administrative/index.html">행정재판</a></li>
+			                        <li><a href="../judiciary/duty/patent/index.html">특허재판</a></li>
+			                        <li><a href="../judiciary/duty/insolvency/index.html">회생·파산절차</a></li>
+			                        <li><a href="../judiciary/duty/nonlitigation/index.html">비송절차</a></li>
+			                        <li><a href="../judiciary/duty/unconstitutional/index.html">헌법관련재판</a></li>
+								</ul>
+							</li>
+							<h3><span class="hide">사법의 정보화</span></h3>
+							<li><a href="javascript:;">사법의 정보화</a>
+								<ul class="dep2">
+			                    	<li><a href="../judiciary/information/progress/index.html">추진경과</a></li>
+			                        <li><a href="../judiciary/information/trialoffice/index.html">재판사무시스템</a></li>
+			                        <li><a href="../judiciary/information/etrial/index.html">전자소송</a></li>
+			                        <li><a href="../judiciary/information/public/index.html">대국민 사법정보서비스</a></li>
+								</ul>
+							</li>
+							<h3><span class="hide">사법의 국제화</span></h3>
+							<li><a href="javascript:;">사법의 국제화</a>
+								<ul class="dep2">
+			                    	<li><a href="../judiciary/international/relation/index.html">국제사법교류</a></li>
+			                        <li><a href="../judiciary/international/conference/index.html">국제 학술행사 개최</a></li>
+			                        <li><a href="../judiciary/international/activity/index.html">법관의 국제 활동</a></li>
+								</ul>
+							</li>
+							<h3><span class="hide">사법의 역사</span></h3>
+							<li><a href="javascript:;">사법의 역사</a>
+								<ul class="dep2">
+			                    	<li><a href="../judiciary/history/history/index.html">사법제도의 변천</a></li>
+			                        <li><a href="../judiciary/history/robe/index.html">법복의 변천</a></li>
+								</ul>
+							</li>
+							<h3><span class="hide">학술지『사법』</span></h3>
+							<li><a href="javascript:;">학술지『사법』</a>
+								<ul class="dep2">
+									<li><a href="javascript:;" class="mPlus">소개</a>
+										<ul class="dep3">
+											<li><a href="../Error2.html">소개 및 일정</a></li>
+											<li><a href="../Error2.html">투고 요령</a></li>
+											<li><a href="../Error2.html">편집위원 현황</a></li>
+										</ul>
+									</li>
+									<li><a href="javascript:;" class="mPlus">관련규정</a>
+										<ul class="dep3">
+											<li><a href="../judiciary/journal/regulation/regulation_01/index.html">간행규정</a></li>
+											<li><a href="../judiciary/journal/regulation/regulation_02/index.html">편집위원회에 관한 규정</a></li>
+											<li><a href="../judiciary/journal/regulation/regulation_03/index.html">연구윤리에 관한 규정</a></li>
+											<li><a href="../judiciary/journal/regulation/regulation_04/index.html">논문작성 및 투고에 관한 규정</a></li>
+											<li><a href="../judiciary/journal/regulation/regulation_05/index.html">논문 심사규정</a></li>
+										</ul>
+									</li>
+									<li><a href="../../external.html?link=https://www.scourt.go.kr/judiciary/journal/publish/PublishList.work">발간 자료</a></li>
+								</ul>
+							</li>
+						</ul>	
+						
+					</div>
+					<!-- //Judiciary menu allMenu -->
+					
+				</div>
+				<!-- //tab4 -->
+			</div>
+			<!-- //tabContents -->
+			
+		</div>
+		<!--  //Tab -->
+		<div class="sitemapClose">
+			<a href="javascript:;" class="layerClose"><img src="common/images/layerClose.png" alt="닫기 버튼"></a>
+		</div>
+	</div>
+</div>
+<!--  //Sitemap -->
+<!-- main -->
+<div class="mainOut">
+	<div class="mainIn">
+		
+		<div class="dummy">
+			<img src="common/images/dummy.png" alt="">
+		</div>
+			 
+		<ul class="gateimg">
+			<li class="mimg"><img src="common/images/gateImage_01.jpg" alt="대법원 전경"></li>			
+			<li class="mimg"><img src="common/images/gateImage_02.jpg" alt="위에서 본 대법원 중앙 현관과 정원"></li>
+			<li class="mimg"><img src="common/images/gateImage_03.jpg" alt="대법원 중앙 현관과 꽃핀 정원"></li>
+			<li class="mimg"><img src="common/images/gateImage_04.jpg" alt="대법원 중앙홀과 가인 김병로 초대대법원장 동상"></li>
+			<li class="mimg"><img src="common/images/gateImage_05.jpg" alt="서울법원 종합청사 중앙현관 법원마크"></li>
+		</ul>
+		<!--div class="banner">
+			<a href="#" class="bannerImg"><img src="/scourt/common/images/banner_20181129_ing.jpg" alt="대법원 공개변론 생중계 안내 배너" usemap="#bmap"></a>
+			<map name="bmap">
+				<area shape="rect" coords="155,140,235,165" href="https://tv.naver.com/l/10815" target="_blank" title="NAVER 생중계(새창열림)">
+				<area shape="rect" coords="245,140,310,165" href="https://www.youtube.com/watch?v=xdWCa1sXeXA" target="_blank" title="YouTube 생중계(새창열림)">
+				<area shape="rect" coords="320,140,430,165" href="https://www.facebook.com/scourtkorea/415845695618447" target="_blank" title="facebook 생중계(새창열림)">
+			</map>
+		</div>
+		<div class="mbanner">
+			<a href="http://www.scourt.go.kr/news/NewsViewAction2.work?gubun=701&seqnum=160" class="mbannerImg"><img src="/scourt/common/images/mbanner_20181129.jpg" alt="대법원 공개변론 생중계 안내 배너"></a>
+			<ul>
+				<li><img src="/scourt/common/images/mbanner_20180118_scourt.jpg" alt=""></li>
+				<li><a href="https://tv.naver.com/l/10815" class="mbannerImg" target="_blank" title="NAVER 생중계(새창열림)"><img src="/scourt/common/images/mbanner_20180322_naver.jpg" alt="네이버 생중계"></a></li>
+				<li><a href="https://www.youtube.com/watch?v=xdWCa1sXeXA" class="mbannerImg" target="_blank" title="YouTube 생중계(새창열림)"><img src="/scourt/common/images/mbanner_20180322_youtube.jpg" alt="YouTube 생중계"></a></li>
+				<li><a href="https://www.facebook.com/scourtkorea/videos/415845695618447" class="mbannerImg" target="_blank" title="facebook 생중계(새창열림)"><img src="/scourt/common/images/mbanner_20180322_facebook.jpg" alt="KTV 생중계"></a></li>
+			</ul>
+		</div-->
+		<div class="anc">
+			<a href="javascript:;" class="ancL"><img src="common/images/ancorL.png" alt="이전"></a>
+			<a href="javascript:;" class="ancR"><img src="common/images/ancorR.png" alt="다음"></a>
+		</div>
+		
+		<div class="control2" >
+			<a href="javascript:;" class="ancL"><img src="common/images/sbtn_player_back.png" alt="이전"></a>
+			<a href="javascript:;" class="pause"><span class="hide">정지</span></a>
+			<a href="javascript:;" class="ancR"><img src="common/images/sbtn_player_next.png" alt="다음"></a>
+		</div>
+		
+		<div class="linkArea">
+			<div class="bg_potal">
+				<a href="../../external.html?link=https://www.scourt.go.kr/portal/main.jsp" class="linkImg">
+					<img src="common/images/link_portal.png" alt="">
+					<div class="linkTxt t01">대국민서비스</div>
+				</a>
+			</div>
+			<div class="bg_supreme">
+				<a href="../../external.html?link=https://www.scourt.go.kr/supreme/supreme.jsp" class="linkImg">
+					<img src="common/images/link_supreme.png" alt="">
+					<div class="linkTxt t02" >대법원</div>
+				</a>
+			</div>
+			<div class="bg_each">
+				<a href="../../external.html?link=https://www.scourt.go.kr/region/location/RegionLocationListAction.work" class="linkImg">
+					<img src="common/images/link_each.png" alt="">
+					<div class="linkTxt t03">각급법원</div>
+				</a>
+			</div>
+			<div class="bg_judi">
+				<a href="../judiciary/index.html" class="linkImg">
+					<img src="common/images/link_judi.png" alt="">
+					<div class="linkTxt t04">사법부 소개</div>
+				</a>
+			</div>
+		</div>
+
+		
+	</div>
+</div>
+<!--  //main -->
+
+<!-- footer -->
+<div class="footerOut">
+	<div class="footer">
+		<div class="info">
+		<!-- 
+			<div class="footLink">
+				<a href="/portal/popup/gaein_pop.html" onclick="window.open(this.href, 'info','scrollbars=yes,width=707,height=600', '_blank'); return false;" onkeypress="if(event.keyCode == 13){window.open(this.href,'personalinfo','scrollbars=yes,width=707,height=600', '_blank'); return false;}" title="개인정보처리방침(새창)">개인정보처리방침</a><span>|</span>
+				<a href="/info/location/VideoAction.work?str=etc" target="_blank" title="영상정보처리기기 운영·관리방침(새창으로 열기)">영상정보처리기기 운영·관리방침</a><span>|</span>
+				<a href="/portal/popup/jeojak_pop.html" onclick="window.open(this.href, 'info','scrollbars=yes,width=707,height=600', '_blank'); return false;" onkeypress="if(event.keyCode == 13){window.open(this.href,'personalinfo','scrollbars=yes,width=707,height=600', '_blank'); return false;}" title="저작권보호정책(새창)">저작권보호정책</a>
+			</div>
+			<div class="address">
+				(06590) 서울특별시 서초구 서초대로 219 (서초동) <br>
+				대표전화 02) 3480-1100 / 홈페이지 이용 문의 02)3480-1715(평일 9시~18시)인터넷등기소 민원센터 1544-0770<br>				
+			</div>
+		 -->
+		 	<br>
+			<div>Copyright 2016 Supreme Court of Korea. All Rights Reserved.</div>
+		</div>
+		<!-- 
+		<div class="sns">
+			<ul>
+				<li><a class="facebook" href="http://www.facebook.com/scourtkorea" target="_blank" title="대법원 페이스북(새창)"></a></li>
+				<li><a class="twitter" href="http://twitter.com/scourtkorea" target="_blank" title="대법원 트위터(새창)"></a></li>
+				<li><a class="youtube" href="http://www.youtube.com/user/scourtkorea" target="_blank" title="대법원 유튜브(새창)"></a></li> 
+				<li><a class="instagram" href="https://www.instagram.com/scourtkorea/" target="_blank" title="대법원 인스타그램(새창)"></a></li> 
+				<li><a class="naverblog" href="http://blog.naver.com/law_zzang" target="_blank" title="대법원 네이버 블로그(새창)"></a></li> 
+				<li><a class="daumblog" href="http://blog.daum.net/law_zzang" target="_blank" title="대법원 다음 블로그(새창)"></a></li> 
+				<li><a class="kakao" href="http://story.kakao.com/ch/scourt/app" target="_blank" title="대법원 카카오스토리(새창)"></a></li> 	
+			</ul>
+		</div>
+		-->
+	</div>
+</div>
+<!-- //footer -->
+
+
+
+   <script type="text/javascript">
+	   window.onload = function(){
+			var mobileYn = detectmob();
+			var nodes = $("div.navibox").children();
+			
+			var menuNm="";
+			nodes.each(function(){
+				if("home" == $(this).attr("class") || "midNavi" == $(this).attr("class") || "spot" == $(this).attr("class")){
+					menuNm+=""+$(this).text();
+				}
+			});	
+			fn_reg_menu_log(mobileYn, menuNm);
+		}
+   </script>
+
+<!-- Mirrored from www.scourt.go.kr/scourt/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 02 Dec 2025 16:27:33 GMT -->
+</html>

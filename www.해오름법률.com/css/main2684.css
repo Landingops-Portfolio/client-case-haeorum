@@ -1,0 +1,1103 @@
+/* INDEX------------------------------------------------------------------------ */
+/* MEDIA QUERY */
+/* ----------------------------------------------------------------------------- */
+
+/* ----------------------------------------------------------------------------- */
+/* LAYOUT */
+/* ----------------------------------------------------------------------------- */
+	/* 더보기 */
+		.m_more_btn																																	{ display:block; overflow:hidden; position:relative; }
+		.m_more_btn::before																													{ display:block; overflow:hidden; position:absolute; top:0; left:0; width:55px; height:55px; border-radius:999px; background:#abc; content:''; transition-duration:.5s; }
+		.m_more_btn span																														{ display:block; overflow:hidden; height:55px; line-height:55px; font-family: 'Montserrat', sans-serif; font-size:14px; letter-spacing:0; font-weight:600; margin-left:20px; position:relative; z-index:2; }
+
+	/* 영문 */
+		.m_tit																																				{ display:block; overflow:hidden; font-size:14px; font-family: 'Montserrat', sans-serif; font-weight:600; letter-spacing:0; line-height:130%; word-break:keep-all; }
+		.m_ttit																																				{ display:block; overflow:hidden; font-family: 'GmarketSansBold'; font-size:50px; line-height:140%; word-break:keep-all;  }
+		.m_ttxt																																			{ display:block; overflow:hidden; }
+		.m_ttxt span																																	{ display:block; overflow:hidden; line-height:160%; word-break:keep-all; opacity:.7; }
+
+/* ----------------------------------------------------------------------------- */
+/* 메인비주얼 */
+/* ----------------------------------------------------------------------------- */
+	.m_visual_wrap																										{ display:block; overflow:hidden; position:relative; height:100%; min-height:800px; }
+	.m_visual_wrap .bx-wrapper, .m_visual_wrap .bx-viewport								{ height:100% !important; }
+		.mv_slide																											{ display:block; overflow:hidden; position:relative; height:100%; }
+		.mv_slide li																											{ display:block; overflow:hidden; position:relative; height:100%; }
+			.mv_bg1																											{ background:url('../images/main/mv_bg1.jpg') center center no-repeat;  background-size:cover; }
+			.mv_bg2																											{ background:url('../images/main/mv_cert_bg.jpg') center center no-repeat;  background-size:cover; }
+			.mv_bg3																											{ background:url('../images/main/mv_lawyer_bg.jpg') center center no-repeat;  background-size:cover; }
+				.mv_text_wrap																							{ display:block; width:90%; position:absolute; top:30%; left:50%; transform:translateX(-50%); text-align:center; color:#fff; }
+				.mv_bg2 .mv_text_wrap																			{ top:50%; transform:translate(-50%, -50%); }
+					.mv_text_core																						{ display:block; overflow:hidden; }
+						.mv_etxt																								{ display:block; overflow:hidden; font-family: 'Montserrat', sans-serif; font-size:14px; letter-spacing:7px; font-weight:600; }
+						.mv_ttit																								{ display:block; overflow:hidden; font-family: "Nanum Myeongjo", serif; font-size:70px; line-height:140%; word-break:keep-all; font-weight:700; letter-spacing:-.5px; margin:40px 0 30px 0; }
+						.mv_ttxt																								{ display:block; overflow:hidden; }
+						.mv_ttxt span																						{ display:block; overflow:hidden; font-size:18px; line-height:160%; word-break:keep-all; margin-top:2px; }
+
+					.mv_cert_wrap																						{ display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; margin:0 auto; width:90%; max-width:1600px; }
+						.mv_cert_text																						{ display:block; overflow:hidden; text-align:left; width:calc(100% - 800px); }
+							.mv_cert_ttit																					{ display:block; overflow:hidden; margin:15px 0 50px -5px; }
+							.mv_cert_ttit span																			{ display:block; overflow:hidden; line-height:150%; word-break:keep-all; font-family: "Nanum Myeongjo", serif; font-size:50px; line-height:140%; word-break:keep-all; font-weight:500; letter-spacing:-2px; }
+							.mv_cert_ttit b																				{ display:block; overflow:hidden; line-height:150%; word-break:keep-all; font-family: "Nanum Myeongjo", serif; font-size:50px; line-height:140%; word-break:keep-all; font-weight:700; letter-spacing:-2px; }
+						.mv_cert_img																						{ display:flex; flex-wrap:wrap; justify-content:space-between; width:700px; margin-left:auto; }
+						.mv_cert_img li																					{ display:block; overflow:hidden; width:calc(48% - 8px); }
+						.mv_cert_img img																				{ display:block; overflow:hidden; width:100%; }
+						.mv_cert_img img.mv_cert_imgm													{ display:none; }
+							
+
+					.mv_lawyer																								{ margin:0 auto; width:90%; max-width:1600px;   position:relative; z-index:2; }
+					.mv_lawyer .mv_text_core																	{ text-align:left; }
+
+					.mv_lawyer_img																					{ display:block; overflow:hidden; position:absolute; top:10%; right:10%; width:700px; }
+
+		.mv_util_wrap																									{ display:block; overflow:hidden; position:absolute; bottom:8%; left:50%; transform:translateX(-50%); text-align:center; z-index:100; }
+			.mv_page_wrap																								{ display:inline-block; overflow:hidden; vertical-align:middle; margin-top:-3px; }
+				.mv_page_btn																							{ display:inline-block; overflow:hidden; vertical-align:middle; width:70px; height:4px; position:relative; background:rgba(255,255,255,.3); margin:0 4px; }
+				.mv_page_btn::after																					{ display:block; overflow:hidden; width:0; height:100%; position:absolute; top:0; left:0; background:#fff; content:''; transition-duration:5s; }
+				.mv_page_btn.active::after																		{ width:100%; }
+			.mv_move_btn																								{ display:inline-block; overflow:hidden; vertical-align:middle; width:8px; height:14px; margin:0 15px; }
+			.mv_move_btn a																							{ display:block; overflow:hidden; width:100%; height:100%; font-size:0; text-indent:-999px; }
+			.mv_prev_btn a																								{ background:url('../images/main/mv_prev_icon.png') center center no-repeat; }
+			.mv_next_btn a																								{ background:url('../images/main/mv_next_icon.png') center center no-repeat; }
+
+			.mv_contoll_btn																								{ display:inline-block; overflow:hidden; vertical-align:middle; width:6px; height:14px;margin:0 5px 0 15px; }
+			.mv_stop_btn																									{ background:url('../images/main/mv_stop_icon.png') center center no-repeat; }
+			.mv_play_btn																									{ background:url('../images/main/mv_play_icon.png') center center no-repeat; display:none; }
+
+		.mv_scroll_wrap																									{ display:block; overflow:hidden; position:absolute; bottom:15%; left:0; z-index:90; color:#fff; transform:rotate(90deg); }
+			.mv_scroll_txt																									{ display:inline-block; overflow:hidden; vertical-align:middle; font-size:12px; font-family: 'Montserrat', sans-serif; letter-spacing:0; font-weight:500; }
+			.mv_scroll_bar																								{ display:inline-block; overflow:hidden; vertical-align:middle; width:60px; height:4px; position:relative; background:rgba(255,255,255,.4); }
+			.mv_scroll_bar span																						{ display:block; overflow:hidden; position:absolute; top:0; left:0; width:0; height:100%; background:#fff; animation:mv_bar 6s infinite; }
+			@keyframes mv_bar { 0 { width:0; } 50% { width:100%; } 100% { width:0; }  }
+
+/* ----------------------------------------------------------------------------- */
+/* 카운터 */
+/* ----------------------------------------------------------------------------- */
+	.m_f1_wrap																															{ display:block; overflow:hidden; background:#faf3ec url('../images/main/m_f1_bg.png') center bottom no-repeat; }
+		.m_f1_core																															{ display:block; overflow:hidden; width:90%; max-width:1600px; margin:100px auto; }
+			.m_count_wrap																												{ text-align:center; }
+				.m_count_top																											{ display:block; overflow:hidden; }
+					.m_count_ttit																											{ display:block; overflow:hidden; font-family: "Nanum Myeongjo", serif; font-weight:700; font-size:44px; line-height:140%; word-break:keep-all;}
+					.m_count_ttxt																										{ display:block; overflow:hidden; font-size:18px; line-height:140%; word-break:keep-all; opacity:.7; margin:40px 0 70px 0; }
+				.m_count_cont																											{ display:flex; flex-wrap:wrap; justify-content:space-between; }
+					.mc_item_wrap																										{ display:block; overflow:hidden; width:calc(50% - 80px); }
+						.mc_stit_wrap																									{ display:block; overflow:hidden; position:relative; }
+							.mc_stit																											{ display:block; overflow:hidden; color:#c49a6c; font-size:36px; font-weight:600; line-height:130%; }
+							.m_count2 .mc_stit																						{ color:#1f425f; }
+							.mc_stit_bar																									{ display:flex; flex-wrap:wrap; justify-content:space-between; position:absolute; top:50%; transform:translateY(-50%); left:0; width:100%;  }
+							.mc_stit_bar span																							{ display:block; width:calc(50% - 150px); height:1px; background:#c49a6c; position:relative;}
+							.mc_stit_bar span:nth-child(1)::after															{ display:block; overflow:hidden; position:absolute; top:50%; transform:translateY(-50%); right:0; width:7px; height:7px; border-radius:999px; background:#c49a6c; content:''; }
+							.mc_stit_bar span:nth-child(2)::after															{ display:block; overflow:hidden; position:absolute; top:50%; transform:translateY(-50%); left:0; width:7px; height:7px; border-radius:999px; background:#c49a6c; content:''; }
+
+							.m_count2 .mc_stit_bar span																		{ background:#1f425f;}
+							.m_count2 .mc_stit_bar span:nth-child(1)::after										{ background:#1f425f; }
+							.m_count2 .mc_stit_bar span:nth-child(2)::after										{ background:#1f425f; }
+
+						.mc_info_wrap																									{ display:flex; flex-wrap:wrap; justify-content:space-between; margin:40px; margin-bottom:0 !important; }
+							.mc_info_item																								{ display:block; overflow:hidden; width:32%; }
+							.mc_info_item img																						{ display:block; overflow:hidden; margin:0 auto; }
+								.mc_info_subj																								{ display:block; overflow:hidden; font-size:18px; line-height:130%; margin:30px auto 20px auto; }
+							.mc_info_number																							{ display:none !important; overflow:hidden; font-family: "Nanum Myeongjo", serif; font-size:44px; font-weight:800; color:#c49a6c; line-height:120%; letter-spacing:-2px; }
+							.m_count2 .mc_info_number																		{ color:#1f425f; }
+							.mc_info_number span																					{ display:inline-block; font-size:20px; font-weight:700; margin:5px 0 0 -5px; overflow:hidden; vertical-align:middle;}
+
+/* ----------------------------------------------------------------------------- */
+/* 성공사례 */
+/* ----------------------------------------------------------------------------- */
+	.m_f2_wrap																															{ display:block; overflow:hidden; background:#3c3b3c url('../images/main/m_f2_bg.jpg') center bottom no-repeat; background-size:cover; position:relative; color:#fff; }
+	.m_f2_wrap::after																													{ display:block; overflow:hidden; width:100%; position:absolute; bottom:-1.5%; left:0; text-align:center; content:'SUCCESS STORY'; font-family: "Playfair Display", serif; letter-spacing:0; font-size:12vw; line-height:100%; font-weight:800; opacity:.03; }
+		.m_f2_core																															{ display:block; overflow:hidden; width:90%; max-width:1600px; margin:130px auto; position:relative; z-index:2; }
+			.m_success_wrap																											{ display:flex; flex-wrap:wrap; justify-content:space-between; }
+	
+	/* 상단 */
+		.m_success_top																													{ display:block; overflow:hidden; width:450px; }
+	
+		/* 타이틀 */
+			.ms_tit_wrap																													{ display:block; overflow:hidden; }
+				.m_success_ttit																											{ margin:40px 0 10px 0; }
+				.m_success_ttxt																											{ display:block; overflow:hidden; line-height:160%; word-break:keep-all; opacity:.7; }
+
+		/* 검색 */
+			.ms_sch_wrap																												{ display:block; overflow:hidden; border:1px solid rgba(255,255,255,.5); box-sizing:border-box; margin:55px 0 25px 0; }
+				.ms_sch_core																												{ display:flex; flex-wrap:wrap; justify-content:space-between; margin:20px; }
+					.ms_sch_write																										{ display:block; overflow:hidden; width:calc(100% - 21px); }
+					.ms_sch_write input																								{ display:block; overflow:hidden; width:100%; padding:0 10px; background:none; font-size:15px; color:#fff; font-weight:500; }
+					.ms_sch_btn																											{ display:block; overflow:hidden; width:21px; }
+					.ms_sch_btn input																									{ display:block; overflow:hidden; width:100%; height:100%; background:url('../images/main/ms_sch_icon.png') center center no-repeat; }
+
+		/* 키워드 */
+			.ms_keyword_wrap																										{ display:block; overflow:hidden; font-size:15px; }
+				.ms_keyword_dl																											{ display:flex; flex-wrap:wrap; justify-content:space-between; }
+					.ms_keyword_dt																									{ display:block; overflow:hidden; color:#c49a6c; width:100px; line-height:130%; }
+					.ms_keyword_dd																									{ display:block; overflow:hidden; width:calc(100% - 100px); height:50px; }
+					.ms_keyword_dd a																								{ display:inline-block; overflow:hidden; color:#fff; opacity:.7; line-height:130%; margin:0 5px 7px 0; }
+					.ms_keyword_dd a:hover																						{ text-decoration:underline; }
+
+		/* 더보기 */
+			.m_more_btn.ms_more_btn																						{ margin-top:100px; }
+			.m_more_btn.ms_more_btn::before																			{ background:#c49a6c; }																					
+			.m_more_btn.ms_more_btn:hover::before																{ background:#012545; }																					
+			.m_more_btn.ms_more_btn span																				{ color:#fff; }
+
+	/* 본문 */
+		.m_success_cont																												{ display:block; overflow:hidden; width:calc(100% - 650px); }
+
+		/* 상단 글 */
+			.ms_summary_wrap																										{ display:block; overflow:hidden; font-size:36px; line-height:150%; word-break:keep-all; font-style:italic; padding-right:3px; }
+
+		/* 탭버튼 */
+			.ms_tab_wrap																												{ display:block; overflow:hidden; margin:80px 0 30px 0; }
+				.ms_tab																														{ display:inline-block; overflow:hidden; opacity:.7; height:35px; line-height:35px; border:1px solid #fff; box-sizing:border-box; border-radius:999px; text-align:center; padding:0 25px; color:#fff; font-weight:300; margin-right:7px; margin-bottom:5px; }
+				.ms_tab.active																											{ opacity:1; background:#c49a6c; border-color:#c49a6c; font-weight:500; }
+
+		/* 슬라이드 */
+			.ms_body_wrap																												{ display:block; overflow:hidden; }
+				.ms_body																													{ display:block; overflow:hidden; opacity:0; height:0; }
+				.ms_body.active																											{ opacity:1; height:auto; }
+					.ms_slide_wrap																										{ display:block; overflow:hidden; }
+						.ms_item_wrap																									{ display:block; overflow:hidden; }
+							.ms_text_wrap																								{ display:block; overflow:hidden; transition-duration:.5s; background:#fff;  }
+								.ms_text_core																							{ display:block; overflow:hidden; margin:20px; margin-bottom:40px; }
+									.ms_util_wrap																						{ display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; }
+										.ms_util_cate																						{ display:block; overflow:hidden; width:80px; height:35px; line-height:35px; text-align:center; color:#fff; background:#002746; transition-duration:.5s; }
+										.ms_util_more																					{ display:block; overflow:hidden; margin-top:-2px; opacity:0; transition-duration:.5s; }
+										.ms_util_more span																			{ display:inline-block; overflow:hidden; vertical-align:middle; color:#fff; font-size:14px; font-family: 'Montserrat', sans-serif; font-weight:600; letter-spacing:-.1px; margin-right:4px; }
+										.ms_util_more img																			{ display:inline-block; overflow:hidden; vertical-align:middle; }
+									.ms_subj_wrap																						{ display:block; overflow:hidden; font-size:20px; line-height:130%; font-family: 'GmarketSansMedium'; white-space:nowrap; text-overflow:ellipsis; margin:30px 0 15px 0; transition-duration:.5s; }
+									.ms_txt_wrap																							{ display:block; overflow:hidden; word-wrap:break-word; word-break:keep-all; line-height:160%; text-overflow:ellipsis; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; height:50px; transition-duration:.5s; opacity:.7; }
+							.ms_img_wrap																								{ display:block; overflow:hidden; position:relative; padding-bottom:60%; background:#f8f8f8; }
+							.ms_img_wrap img																						{ display:block; overflow:hidden; position:absolute; top:50%; left:50%; transform:translate(-50%, -50%); width:auto; min-width:100%; min-height:100%; transition-duration:.5s; opacity:.2; }
+								.ms_decision_wrap																					{ display:block; overflow:hidden; position:absolute; top:50%; left:50%; transform:translate(-50%, -50%); width:90%; max-width:200px; border-top:2px solid #002746; border-bottom:2px solid #002746; box-sizing:border-box; z-index:10; transition-duration:.5s; }
+									.ms_decision_core																					{ display:block; overflow:hidden; margin:20px 15px 15px 15px; font-family: 'GmarketSansBold'; color:#002746; line-height:130%; word-break:keep-all; font-size:24px; text-align:center; }
+
+							.ms_lawyer_wrap																							{ display:block; overflow:hidden; background:#fff; }
+								.ms_lawyer_core																						{ display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; margin:10px 20px; }
+									.ms_lawyer_img																						{ display:block; overflow:hidden; width:70px; border-radius:999px; }
+									.ms_lawyer_img img																				{ display:block; overflow:hidden; width:100%; margin:0 auto; }
+									.ms_lawyer_txt																						{ display:block; overflow:hidden; width:calc(100% - 100px); }
+										.ms_lawyer_part																				{ display:block; overflow:hidden; font-weight:700; line-height:130%; word-break:keep-all; font-size:22px;  font-family: "SF_HambakSnow"; letter-spacing:3px; }
+										.ms_lawyer_name																				{ display:block; overflow:hidden; margin-top:5px; line-height:130%; word-break:keep-all; font-size:15px; }
+
+						.ms_item_wrap:hover .ms_text_wrap																{ background:#c49a6c; }
+						.ms_item_wrap:hover .ms_util_cate																{ background:#fff; color:#c49a6c; }	
+						.ms_item_wrap:hover .ms_util_more																{ opacity:.7; }	
+						.ms_item_wrap:hover .ms_subj_wrap																{ color:#fff; }	
+						.ms_item_wrap:hover .ms_txt_wrap																{ color:#fff; }	
+						.ms_item_wrap:hover .ms_img_wrap img														{ transform:translate(-50%, -50%) scale(1.1); }
+
+					.ms_setting_wrap																									{ display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; margin-top:75px; }
+						.ms_control_wrap																								{ display:flex; flex-wrap:wrap; justify-content:space-between; width:50px; }
+							.ms_move_btn																								{ display:block; overflow:hidden; width:13px; height:24px; }
+							.ms_prev_btn																									{ background:url('../images/main/ms_prev_icon.png') center center no-repeat; }
+							.ms_next_btn																									{ background:url('../images/main/ms_next_icon.png') center center no-repeat; }
+						.ms_pagination_wrap																						{ display:block; overflow:hidden; width:calc(100% - 70px); height:2px; }
+							.ms_pagination																								{ display:block; overflow:hidden; width:100%; height:2px; background:#504f50; }
+							.ms_pagination .swiper-pagination-progressbar-fill									{ background:#fff !important; }
+
+/* ----------------------------------------------------------------------------- */
+/* 회사소개 */
+/* ----------------------------------------------------------------------------- */
+	.m_f3_wrap																																	{ display:block; overflow:hidden; }
+		.m_info_wrap																																{ display:block; overflow:hidden; position:relative; background:url('../images/main/m_info_bg.jpg') center center no-repeat; background-size:cover; }
+			.mi_top_wrap																															{ display:block; overflow:hidden; width:90%; max-width:1600px; margin:150px auto 300px auto; text-align:center; }
+				.mi_etit.m_tit																														{ color:#c49a6c; }
+				.mi_ttit																																{ display:block; overflow:hidden; margin:30px 0 40px 0; }
+				.mi_ttit span																														{ display:block; overflow:hidden; font-family: "Nanum Myeongjo", serif; color:#002746; font-size:50px; line-height:130%; word-break:keep-all; font-weight:700; }
+				.mi_ttit span:last-child																										{ color:#c49a6c; }
+				.mi_ttxt																																{ display:block; overflow:hidden; }
+				.mi_ttxt span																														{ display:block; overflow:hidden; color:#696969; font-size:20px; line-height:150%; word-break:keep-all; }
+
+		.m_info_view																																{ display:flex; flex-wrap:wrap; justify-content:space-between; position:relative; z-index:2; }
+			.m_info_item																															{ display:block; position:relative; }
+				.m_info_btn																														{ display:block; overflow:hidden; background:#002645; }
+					.m_info_inner																													{ display:block; overflow:hidden; margin:60px 10px; text-align:center; }
+						.m_info_tit1																												{ display:block; overflow:hidden; color:#fff;  font-size:36px; line-height:140%; word-break:keep-all; font-family: "Nanum Myeongjo", serif; }
+						.m_info_tit2																												{ display:block; overflow:hidden; color:#4f7594; font-size:18px; line-height:140%; word-break:keep-all; font-family: "Playfair Display", serif; letter-spacing:0; margin-top:15px; }
+				.mi_card_wrap																													{ display:block; overflow:hidden; position:absolute; bottom:0; left:0; width:100%; background-position:center center; background-repeat:no-repeat; background-size:cover; height:0; text-align:center; color:#fff; transition-duration:.5s; }
+				.m_info_item:hover .mi_card_wrap																				{ height:530px; }
+				.m_info1 .mi_card_wrap																									{ background-image:url('../images/main/mi_card_bg1.jpg'); }
+				.m_info2 .mi_card_wrap																									{ background-image:url('../images/main/mi_card_bg2.jpg'); }
+				.m_info3 .mi_card_wrap																									{ background-image:url('../images/main/mi_card_bg3.jpg'); }
+				.m_info4 .mi_card_wrap																									{ background-image:url('../images/main/mi_card_bg4.jpg'); }
+				.m_info5 .mi_card_wrap																									{ background-image:url('../images/main/mi_card_bg5.jpg'); }
+					.mi_card_core																												{ display:block; overflow:hidden; }
+						.mi_card_top																												{ display:block; overflow:hidden; margin:100px 15px;  }
+							.mi_card_ttit																											{ display:block; overflow:hidden; font-family: "Nanum Myeongjo", serif; font-size:36px; line-height:130%; word-break:keep-all; }
+							.mi_card_ttxt																											{ display:block; overflow:hidden; color:#c2a087; font-size:18px; line-height:140%; word-break:keep-all; font-family: "Playfair Display", serif; letter-spacing:0; margin-top:3px; }
+						.mi_card_cont																											{ display:block; overflow:hidden; }
+							.mi_card_txt																											{ display:block; overflow:hidden; line-height:150%; word-break:keep-all; margin:50px 40px; margin-bottom:0; height:150px; opacity:.7; }
+							.mi_card_more																										{ display:block; overflow:hidden; width:60px; height:60px; border:1px solid #fff; box-sizing:border-box; margin:0 auto; border-radius:999px; background:url('../images/main/mi_card_icon.png') center center no-repeat; }
+
+/* ----------------------------------------------------------------------------- */
+/* 변호사소개 */
+/* ----------------------------------------------------------------------------- */
+	.m_f4_wrap																																	{ display:block; overflow:hidden; position:relative; background:#eceadb; }
+	.m_f4_wrap::after																															{ display:block; overflow:hidden; width:100%; position:absolute; bottom:-3%; left:0; text-align:center; content:'PROFESSIONAL'; font-family: "Playfair Display", serif; letter-spacing:10px; font-size:12vw; line-height:100%; font-weight:800; opacity:.03; }
+		.m_f4_core																																	{ display:block; width:90%; max-width:1600px; margin:180px auto 120px auto; }
+			.m_lawyer_wrap																													{ display:block; }
+				.m_lawyer_core																													{ display:flex; flex-wrap:wrap; justify-content:space-between; position:relative; z-index:5; }
+					.ml_top_wrap																													{ display:block; overflow:hidden; margin-top:20px; }
+						.ml_ttit																														{ display:block; overflow:hidden;  font-family: "Playfair Display", serif; color:#002746; font-size:70px; line-height:140%; word-break:keep-all; font-family: "Playfair Display", serif; font-weight:700; }
+						.ml_ttxt																														{ display:block; overflow:hidden; opacity:.7; line-height:160%; word-break:keep-all; margin:60px 0 170px 0; }
+
+						.ml_more_btn::before																								{ background:#002746; }
+						.ml_more_btn:hover::before																					{ background:#460000; }
+						.ml_more_btn span																									{ color:#fff; }
+
+					.ml_cont_wrap																												{ display:block; overflow:hidden; }
+						.ml_summary_wrap																									{ display:block; overflow:hidden; background:url('../images/main/ml_summary_bg.png') left top no-repeat; padding-top:60px; }
+						.ml_summary_wrap span																							{ display:block; overflow:hidden; color:#a49958; font-size:30px; font-family: "Nanum Myeongjo", serif; line-height:150%; font-weight:700; word-break:keep-all; }
+
+						.ml_info_wrap																											{ display:block; overflow:hidden; margin-top:90px; }
+							.ml_name_wrap																										{ display:block; overflow:hidden; }
+							.ml_name_wrap strong																							{ display:inline-block; overflow:hidden; vertical-align:middle; line-height:130%; word-break:keep-all; font-size:50px; font-family: 'GmarketSansBold'; }
+							.ml_name_wrap span																							{ display:inline-block; overflow:hidden; vertical-align:middle; line-height:130%; word-break:keep-all; font-size:24px; font-family: 'GmarketSansMedium'; margin:20px 0 0 5px; }
+							.ml_main_wrap																										{ display:block; overflow:hidden; background:#a49958; }
+								.ml_main_core																									{ display:block; overflow:hidden; color:#fff; font-family: 'GmarketSansMedium'; line-height:140%; word-break:keep-all; font-size:16px; margin:10px 15px 5px 15px; }
+							.ml_list_wrap																											{ display:block; overflow:hidden; }
+								.ml_list																												{ display:block; overflow:hidden; margin-top:50px; }
+								.ml_list li																												{ display:block; overflow:hidden; position:relative; font-size:18px; line-height:140%; word-break:keep-all; opacity:.7; margin-bottom:10px;  padding:0 0 0 15px; }
+								.ml_list li::before																								{ display:block; overflow:hidden; width:6px; height:2px; background:#000; position:absolute; top:12px; left:0; content:''; opacity:.3; }
+								.ml_list2 li																											{ padding:0 0 0 35px; }
+								.ml_list2 li::after																								{ display:block; overflow:hidden; position:absolute; top:0; left:15px; content:'現'; }
+								.ml_list li:last-child																							{ margin:0; }
+
+				.m_lawyer_img																													{ display:block; overflow:hidden; position:absolute; bottom:-30%; left:50%; transform:translateX(-50%); width:479px; margin-left:-100px; }
+				.m_lawyer_img img																											{ display:block; overflow:hidden; width:100%; }
+
+/* ----------------------------------------------------------------------------- */
+/* 의뢰인후기 */
+/* ----------------------------------------------------------------------------- */
+	.m_f5_wrap																													{ display:block; overflow:hidden; }
+		.m_f5_core																													{ display:block; position:relative; width:90%; max-width:1600px; margin:130px auto; }
+			.m_review_wrap																									{ }
+				.mr_top_wrap																									{ display:block; overflow:hidden; margin-bottom:70px; position:relative; }
+					.mr_tit_wrap																									{ display:block; overflow:hidden; margin-right:120px; }
+					.mr_tit_wrap .m_tit																						{ color:#c49a6c; }
+						.mr_ttit																										{ display:block; overflow:hidden; line-height:140%; word-break:keep-all; font-family: 'GmarketSansBold'; font-size:50px; letter-spacing:-2px; margin:40px 0 10px 0; }
+						.mr_ttxt																										{ display:block; overflow:hidden; line-height:130%; word-break:keep-all; opacity:.7; }
+					.mr_more_btn																								{ display:block; overflow:hidden; position:absolute; top:50%; transform:translateY(-50%); right:0; }
+					.mr_more_btn::before																					{ background:#e9dccc; }
+					.mr_more_btn:hover::before																		{ background:#c49a6c; }
+					.mr_more_btn span																						{ opacity:.7; }
+				.mr_cont_wrap																									{ display:block; position:relative; }
+					.mr_slide_wrap																								{ display:block; overflow:hidden; }
+						.mr_btn																										{ display:block; overflow:hidden; }
+							.mr_img_wrap																						{ display:block; overflow:hidden; position:relative; padding-bottom:68%; }
+							.mr_img_wrap img																				{ display:block; overflow:hidden; position:absolute; top:50%; left:50%; transform:translate(-50%, -50%); width:auto; min-width:100%; min-height:100%; transition-duration:.5s; }
+							.mr_text_wrap																						{ display:block; overflow:hidden; border-bottom:1px solid #d9d9d9; box-sizing:border-box; padding:30px 0; }
+								.mr_subj_wrap																					{ display:block; overflow:hidden; font-family: 'GmarketSansMedium'; font-size:20px; line-height:130%; white-space:nowrap; text-overflow:ellipsis; transition-duration:.5s; }
+								.mr_date_wrap																					{ display:block; overflow:hidden; opacity:.5; font-size:14px; font-family: 'Montserrat', sans-serif; line-height:130%; font-weight:500; letter-spacing:0; margin-top:15px; }
+
+						.mr_btn:hover .mr_img_wrap img															{ transform:translate(-50%, -50%) scale(1.05); }
+						.mr_btn:hover .mr_subj_wrap																	{ color:#c49a6c;  }
+
+
+						.mr_util_wrap																							{ display:block; }
+							.mr_move_btn																						{ display:block; overflow:hidden; border-radius:999px; width:60px; height:60px; position:absolute; top:25%; z-index:10; transition-duration:.5s; background-size:100% !important;  }
+							.mr_prev_btn																							{ background:#c49a6c url('../images/main/mr_prev_icon.png') center center no-repeat; left:-30px;}
+							.mr_next_btn																							{ background:#c49a6c url('../images/main/mr_next_icon.png') center center no-repeat; right:-30px; }
+							.mr_prev_btn:hover																				{ background:#002746 url('../images/main/mr_prev_icon.png') center center no-repeat; }
+							.mr_next_btn:hover																				{ background:#002746 url('../images/main/mr_next_icon.png') center center no-repeat; }
+
+/* ----------------------------------------------------------------------------- */
+/* 상담 */
+/* ----------------------------------------------------------------------------- */
+	.m_f6_wrap																															{ display:block; position:relative; overflow:hidden; }
+	.m_f6_wrap::after																													{ display:block; overflow:hidden; position:absolute; bottom:0; left:0; width:100%; height:calc(100% - 300px); background:#464546; content:''; }
+		.m_f6_core																															{ display:flex; flex-wrap:wrap; justify-content:space-between; width:90%; max-width:1600px; margin:0 auto; position:relative; z-index:2; padding-bottom:130px; }
+
+	/* 실시간상담 */
+		.m_inquiry_wrap																												{ display:block; width:calc(50% - 100px); color:#fff; background:#193751; position:relative; }
+		.m_inquiry_wrap::after																										{ display:block; overflow:hidden; width:calc(110% + 200px);  height:100%; background:url('../images/main/m_inquiry_bg.jpg') center center no-repeat; background-size:cover; position:absolute; top:0; right:-100px; content:''; border-radius:0 80px 80px 0;}
+			.m_inquiry_core																												{ display:block; overflow:hidden; margin:100px 0 140px 0; position:relative; z-index:3; }
+				.m_inquiry_top																											{ display:block; overflow:hidden; }
+				.m_inquiry_top .m_ttxt																								{ margin:10px 0 70px 0; }
+				.m_inquiry_form																										{ display:block; overflow:hidden; }
+					.m_inquiry_write																									{ display:block; overflow:hidden; }
+						.m_inquiry_inner																								{ display:flex; flex-wrap:wrap; justify-content:space-between; }
+							.m_inquiry_dl																									{ display:flex; flex-wrap:wrap; justify-content:space-between; width:100%; border-bottom:1px solid rgba(255,255,255,.2); }
+							.m_inquiry_dl2																								{ width:calc(50% - 10px); }
+								.m_inquiry_dt																							{ display:block; overflow:hidden; width:110px; height:60px; line-height:60px; font-weight:500; }
+								.m_inquiry_dd																							{ display:block; overflow:hidden; width:calc(100% - 110px); }
+									.m_inquiry																								{ display:block; overflow:hidden; background:none; width:100%; height:60px; line-height:60px; color:#fff; font-size:14px; opacity:.7; }
+									.m_inquiry::placeholder																		{ color:#fff; font-size:14px; opacity:.7; }
+									select.m_inquiry																					{ border:0; background:url('../images/main/mi_select_icon.png') right center no-repeat; }
+									select.m_inquiry option																		{ color:#000; }
+									textarea.m_inquiry																				{ display:block; overflow-y:auto; resize:none; height:60px; margin:20px 0; line-height:130%; word-break:Keep-all; }
+					.m_inquiry_util																										{ display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; margin-top:30px; }
+						.m_inquiry_chk																									{ display:block; overflow:hidden; width:calc(100% - 200px); }
+						.m_inquiry_chk input																						{ display:none; }
+						.m_inquiry_chk label																							{ display:block; overflow:hidden; color:#fff; font-size:15px; line-height:130%; word-break:keep-all; background-position:left 1px; background-repeat:no-repeat; background-image:url('../images/main/mi_check_off2.png'); padding-left:30px; padding-bottom:2px; }
+						.m_inquiry_chk input:checked + label																{ background-image:url('../images/main/mi_check_on.png'); color:#c49a6c; }
+						.m_inquiry_btn																									{ display:block; overflow:hidden; width:180px; }
+						.m_inquiry_btn button																						{ display:block; overflow:hidden; width:100%; height:50px; line-height:50px; text-align:center; color:#fff; background:#c49a6c; border:0; font-family: 'SCDream'; font-size:20px; font-weight:600; }
+
+	/* 온라인상담 */
+		.m_online_wrap																													{ display:block; overflow:hidden; width:calc(50% - 100px); }
+			.m_online_core																												{ display:block; overflow:hidden; }
+				.m_online_top																											{ display:block; overflow:hidden; position:relative; margin:50px 0 80px 0;  }
+					.mo_tit_wrap																											{ display:block; overflow:hidden; margin-right:200px; }
+						.mo_ttit																												{ margin:30px 0 10px 0; }
+						.mo_etit																												{ color:#c49a6c; }
+					.mo_more_btn																										{ display:block; overflow:hidden; position:absolute; top:50%; transform:translateY(-50%); right:0; }
+					.mo_more_btn::before																							{ background:#e9dccc; }
+					.mo_more_btn:hover::before																				{ background:#c49a6c; }
+					.mo_more_btn span																								{ opacity:.7; }
+				.m_online_cont																											{ display:block; overflow:hidden; }
+					.m_online_view																										{ display:block; overflow:hidden; }
+						.m_online_list																									{ display:block; overflow:hidden; }
+						.m_online_list li																									{ display:block; overflow:hidden; border-bottom:1px solid rgba(255,255,255,.2); box-sizing:border-box; }
+							.m_online_btn																								{ display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; margin:18px 45px; color:#fff; }
+								.mo_cate																										{ display:block; overflow:hidden; width:70px; text-align:center; font-weight:500; line-height:130%; }
+								.mo_subj																										{ display:block; overflow:hidden; text-align:left; width:calc(100% - 220px); font-size:15px; line-height:130%; white-space:nowrap; text-overflow:ellipsis; opacity:.7; }
+								.mo_type																									{ display:block; overflow:hidden; border-radius:999px; width:90px; height:30px; line-height:30px; text-align:center; font-size:15px; }
+								.mo_type1																									{ background:#c49a6c; }
+								.mo_type2																									{ background:rgba(255,255,255,.2); color:rgba(255,255,255,.7); }
+
+/* ----------------------------------------------------------------------------- */
+/* 고객센터 */
+/* ----------------------------------------------------------------------------- */
+	.m_f7_wrap																															{ display:block; position:relative; background:#464546; z-index:2; }
+	.m_f7_wrap::before																												{ display:block; overflow:hidden; position:absolute; top:-25%; right:0; content:'Law Office Haeoreum'; font-size:124px; line-height:140%; font-family: "Playfair Display", serif; font-weight:500; color:#fff; opacity:.05; letter-spacing:-3px; }
+		.m_f7_core																															{ display:block; overflow:hidden; width:90%; max-width:1600px; margin:0 auto; padding-bottom:130px; }
+			.m_cs_wrap																													{ display:block; overflow:hidden; }
+				.m_cs_top																													{ font-family: 'Montserrat', sans-serif;  font-weight:600; color:#fff; }
+				.m_cs_cont																													{ display:flex; flex-wrap:wrap; justify-content:space-between; margin-top:70px; }
+					.m_cs_view																												{ display:block; overflow:hidden; width:530px; font-family: 'GmarketSansMedium'; color:#fff; }
+						.m_cs_item																											{ display:block; overflow:hidden; margin-bottom:40px; padding-bottom:40px; border-bottom:1px solid rgba(255,255,255,.15); box-sizing:border-box; }
+						.m_cs_item:last-child																						{ margin-bottom:0; padding-bottom:0; border-bottom:0 }
+							.m_cs_inner																									{ display:block; overflow:hidden; margin-bottom:10px; position:relative; background-position:left top; background-repeat:no-repeat; }
+							.m_cs1																											{ background-image:url('../images/main/m_cs_icon1.png'); }
+							.m_cs2																											{ background-image:url('../images/main/m_cs_icon2.png'); }
+							.m_cs3																											{ background-image:url('../images/main/m_cs_icon3.png'); }
+							.m_cs4																											{ background-image:url('../images/main/m_cs_icon4.png'); }
+							.m_cs5																											{ background-image:url('../images/main/m_cs_icon5.png'); }
+								.m_cs_dl																										{ display:flex; flex-wrap:wrap; justify-content:space-between; margin:10px 0 10px 70px; font-size:18px; }
+									.m_cs_dt																									{ display:block; overflow:hidden; line-height:140%; word-break:keep-all; width:110px; }
+									.m_cs_dd																								{ display:block; line-height:140%; word-break:keep-all; width:calc(100% - 110px); letter-spacing:-.5px; }
+										.m_cs_tel																							{ display:block; color:#c49a6c; font-size:30px;font-family: 'GmarketSansBold'; line-height:120%; margin-top:-10px; margin-bottom:5px; }
+										.m_etc																									{ font-size:16px; opacity:.7; }
+										.m_cs_time																							{ display:flex; flex-wrap:wrap; justify-content:space-between; }
+										.m_cs_time dt																					{ display:block; overflow:hidden; width:70px; line-height:130%; word-break:keep-all; }
+										.m_cs_time dd																					{ display:block; overflow:hidden; width:calc(100% - 70px); line-height:130%; word-break:keep-all; }
+
+							.m_cs_address																								{ display:flex; flex-wrap:wrap; justify-content:space-between; font-size:18px; margin-bottom:30px; }
+							.m_cs_address dt																							{ display:block; overflow:hidden; width:60px; line-height:130%; word-break:keep-all; }
+							.m_cs_address dd																							{ display:block; overflow:hidden; width:calc(100% - 60px); }
+							.m_cs_address dd span																					{ display:block; overflow:hidden; line-height:150%; word-break:keep-all; }
+
+
+
+					.m_cs_map																												{ display:block; overflow:hidden; width:calc(100% - 600px); background:url('../images/main/m_cs_map.jpg') center center no-repeat; background-size:910px; }	
+
+/* ----------------------------------------------------------------------------- */
+/* MEDIA QUERY */
+/* ------------------------------------------------------------------------------ */
+	@media only screen and (min-width:0px) and (max-width:359px) {			/* width 360이하 모바일(갤럭시S2 대상) */
+		
+	}
+	@media only screen and (min-width:0px) and (max-width:767px) {			/* 모바일(갤럭시노트급 대상) */
+		/* ----------------------------------------------------------------------------- */
+		/* LAYOUT */
+		/* ----------------------------------------------------------------------------- */
+			/* 더보기 */
+				.m_more_btn::before																													{ width:40px; height:40px;  }
+				.m_more_btn span																														{ height:40px; line-height:40px; font-size:14px; }
+
+			/* 영문 */
+				.m_tit																																				{ font-size:12px; }
+				.m_ttit																																				{ font-size:32px;  }
+
+		/* ----------------------------------------------------------------------------- */
+		/* 메인비주얼 */
+		/* ----------------------------------------------------------------------------- */
+			.m_visual_wrap																										{ height:500px; min-height:0; }
+						.mv_text_wrap																							{ top:25%;  }
+						/* .mv_bg2 .mv_text_wrap																			{ top:15%;  } */
+							.mv_text_core																						{ display:block; overflow:hidden; }
+								.mv_etxt																								{ font-size:12px; letter-spacing:2px;  }
+								.mv_ttit																								{ font-size:30px; margin:15px 0; }
+								.mv_ttxt span																						{ font-size:15px;  }
+
+								.mv_cert_text																						{ display:block; text-align:center; width:100%; }
+									.mv_cert_ttit																					{ margin:5px 0 10px 0; }
+									.mv_cert_ttit span																			{ font-size:24px; }
+									.mv_cert_ttit b																				{ font-size:24px; }
+								.mv_cert_img																						{ width:400px; max-width:100%; margin:10px auto 0 auto; }
+								.mv_cert_img img.mv_cert_imgp													{ display:none;  }
+								.mv_cert_img img.mv_cert_imgm													{ display:block; }
+
+				.mv_util_wrap																									{ width:100%; }
+						.mv_page_btn																							{ width:40px; margin:0 2px; }
+					.mv_move_btn																								{ margin:0 7px; }
+					.mv_contoll_btn																								{ margin:0 0 0 7px; }
+
+					.mv_lawyer																								{ left:0; transform:translateX(0); top:15%; }
+					.mv_lawyer .mv_text_core																	{ max-width:100%; text-align:center;  }
+					.mv_lawyer_img																					{ width:300px; right:auto; left:50%; transform:translateX(-50%); top:50%; }
+
+				.mv_scroll_wrap																									{ display:none; }
+
+		/* ----------------------------------------------------------------------------- */
+		/* 카운터 */
+		/* ----------------------------------------------------------------------------- */
+				.m_f1_core																															{ margin:50px auto; }
+							.m_count_ttit																											{ font-size:26px; }
+							.m_count_ttxt																										{ font-size:16px; margin:15px 0 30px 0; }
+							.mc_item_wrap																										{ width:100%; }
+							.m_count1																												{ margin-bottom:20px; }
+									.mc_stit																											{ font-size:22px; }
+									.mc_stit_bar span																							{ width:calc(50% - 80px); }
+
+								.mc_info_wrap																									{ margin:20px 0 0 0;  }
+									.mc_info_item																								{ width:100%; margin-bottom:25px; position:relative; }
+									.mc_info_item:last-child																				{ margin:0; }
+									.mc_info_item img																						{ margin:0 auto; position:absolute; top:0; left:0; }
+										.mc_info_subj																								{ text-align:left; font-size:16px; line-height:130%; margin:0 0 5px 100px; }
+									.mc_info_number																							{ text-align:left; font-size:30px; letter-spacing:-1px; margin-left:100px; }
+									.mc_info_number span																					{ font-size:16px; margin:0 0 0 -5px; }
+
+		/* ----------------------------------------------------------------------------- */
+		/* 성공사례 */
+		/* ----------------------------------------------------------------------------- */
+			.m_f2_wrap::after																													{ bottom:0; }
+				.m_f2_core																															{ margin:50px auto;  }
+			
+			/* 상단 */
+				.m_success_top																													{ width:100%; }
+			
+				/* 타이틀 */
+						.m_success_ttit																											{ margin:20px 0 10px 0; }
+
+				/* 검색 */
+					.ms_sch_wrap																												{ margin:25px 0 15px 0; }
+						.ms_sch_core																												{ margin:15px 10px; }
+							.ms_sch_write input																								{ padding:0; font-size:14px;  }
+
+				/* 키워드 */
+					.ms_keyword_wrap																										{ font-size:14px; }
+							.ms_keyword_dt																									{ width:100%; }
+							.ms_keyword_dd																									{ width:100%; margin-top:15px; }
+							.ms_keyword_dd a																								{ margin:0 5px 5px 0; }
+
+				/* 더보기 */
+					.m_more_btn.ms_more_btn																						{ margin-top:35px; position:absolute; top:0; right:0; }
+
+			/* 본문 */
+				.m_success_cont																												{ width:100%; margin-top:50px; }
+
+				/* 상단 글 */
+					.ms_summary_wrap																										{ display:block; overflow:hidden; font-size:24px;  }
+					.ms_summary_wrap span																								{ display:block; overflow:hidden; }
+
+				/* 탭버튼 */
+					.ms_tab_wrap																												{ margin:30px 0 15px 0; }
+						.ms_tab																														{ padding:0 20px; margin-right:3px; }
+
+				/* 슬라이드 */
+										.ms_text_core																							{ margin-bottom:20px; }
+							.ms_setting_wrap																									{ margin-top:30px; }
+
+		/* ----------------------------------------------------------------------------- */
+		/* 회사소개 */
+		/* ----------------------------------------------------------------------------- */
+					.mi_top_wrap																															{ margin:50px auto; }
+						.mi_ttit																																{ margin:15px 0 20px 0; }
+						.mi_ttit span																														{ font-size:32px; }
+						.mi_ttxt span																														{ font-size:16px; }
+
+						.m_info_btn																														{ display:none; }
+						.mi_card_wrap																													{ position:relative; height:350px; }
+						.m_info_item:hover .mi_card_wrap																				{ height:350px; }
+							.mi_card_core																												{ position:relative; top:50%; transform:translateY(-50%); }
+								.mi_card_top																												{ margin:0 15px;  }
+									.mi_card_ttit																											{ font-size:28px; }
+									.mi_card_ttxt																											{ font-size:16px; }
+									.mi_card_txt																											{ margin:30px 0 0 0; height:100px;  }
+									.mi_card_more																										{ width:50px; height:50px; background-size:15px; }
+
+		/* ----------------------------------------------------------------------------- */
+		/* 변호사소개 */
+		/* ----------------------------------------------------------------------------- */
+			.m_f4_wrap::after																															{ bottom:-1%; }
+				.m_f4_core																																	{ margin:50px auto 50px auto; }
+					.m_lawyer_wrap																													{ padding-bottom:350px; }
+						.m_lawyer_core																													{ display:block; }
+							.ml_top_wrap																													{ margin-top:0; }
+								.ml_ttit																														{ font-size:40px; }
+								.ml_ttxt																														{ margin:25px 0 50px 0; }
+
+								.ml_more_btn																											{ position:absolute; top:10px; right:0; }
+
+								.ml_summary_wrap																									{ background-size:20px; padding-top:30px; }
+								.ml_summary_wrap span																							{ font-size:20px; }
+
+								.ml_info_wrap																											{ margin-top:30px; }
+									.ml_name_wrap strong																							{ font-size:32px;  }
+									.ml_name_wrap span																							{ font-size:18px; margin:8px 0 0 5px; }
+										.ml_main_core																									{ font-size:14px; margin:10px 10px 5px 10px; }
+										.ml_list																												{ margin-top:20px; }
+										.ml_list li																												{ font-size:16px; margin-bottom:5px;  }
+										.ml_list li:last-child																							{ margin:0; }
+
+						.m_lawyer_img																													{ bottom:0; left:50%; transform:translateX(-50%); width:90%; max-width:400px; margin-left:0; height:400px; }
+
+		/* ----------------------------------------------------------------------------- */
+		/* 의뢰인후기 */
+		/* ----------------------------------------------------------------------------- */
+				.m_f5_core																													{ margin:50px auto; }
+						.mr_top_wrap																									{ margin-bottom:30px; }
+							.mr_tit_wrap																									{ margin-right:0; }
+								.mr_ttit																										{ margin:20px 0 10px 0; }
+							.mr_more_btn																								{ top:20%; transform:translateY(20%);  }
+									.mr_text_wrap																						{ padding:20px 0; }
+										.mr_subj_wrap																					{ font-size:17px;  }
+										.mr_date_wrap																					{ font-size:12px; margin-top:10px; }
+
+								.mr_util_wrap																							{ display:flex; flex-wrap:wrap; justify-content:space-between; position:relative; width:80px; height:40px; margin:20px auto 0 auto;  }
+									.mr_move_btn																						{ border-radius:0; width:calc(50% - 1px); height:100%; position:relative; top:0;  }
+									.mr_prev_btn																							{ left:0;}
+									.mr_next_btn																							{ right:0; }
+
+		/* ----------------------------------------------------------------------------- */
+		/* 상담 */
+		/* ----------------------------------------------------------------------------- */
+			.m_f6_wrap::after																													{ height:calc(100% - 990px);  }
+				.m_f6_core																															{ padding-bottom:50px; }
+
+			/* 실시간상담 */
+				.m_inquiry_wrap																												{ width:100%; }
+				.m_inquiry_wrap::after																										{ border-radius: 0;}
+					.m_inquiry_core																												{ margin:50px 0; }
+						.m_inquiry_top .m_ttxt																								{ margin:10px 0 40px 0; }
+									.m_inquiry_dl2																								{ width:100%; }
+											textarea.m_inquiry																				{ height:100px;  }
+								.m_inquiry_chk																									{ width:100%; }
+								.m_inquiry_btn																									{ width:100%; margin:25px auto 0 auto; font-size:17px; }
+
+			/* 온라인상담 */
+				.m_online_wrap																													{ width:100%; }
+						.m_online_top																											{ margin:50px 0; }
+							.mo_tit_wrap																											{ margin-right:0; }
+								.mo_ttit																												{ margin:20px 0 10px 0; }
+									.m_online_btn																								{ margin:15px 0; }
+										.mo_subj																										{ width:calc(100% - 160px);  }
+										.mo_type																									{ width:70px; }
+
+		/* ----------------------------------------------------------------------------- */
+		/* 고객센터 */
+		/* ----------------------------------------------------------------------------- */
+			.m_f7_wrap::before																												{ top:-5%; font-size:40px;  }
+				.m_f7_core																															{ padding-bottom:0; width:100%; }
+						.m_cs_top																													{ width:90%; margin:0 auto;  }
+						.m_cs_cont																													{ margin-top:30px; }
+							.m_cs_view																												{ width:90%; margin:0 auto;  }
+								.m_cs_item																											{ margin-bottom:30px; padding-bottom:30px;  }
+									.m_cs_inner																									{ background-size:30px; }
+										.m_cs_dl																										{ display:block; margin:3px 0 0 40px; font-size:17px; }
+											.m_cs_dt																									{ width:100%; }
+											.m_cs_dd																								{ width:100%; margin-top:5px; font-family: 'GmarketSansLight'; }
+												.m_cs_tel																							{ font-size:24px; margin-top:0; margin-bottom:3px; }
+												.m_etc																									{ font-size:14px; }
+												.m_cs_time dt																					{ width:60px;  }
+												.m_cs_time dd																					{ width:calc(100% - 60px); }
+
+									.m_cs_address																								{ font-size:17px; margin-bottom:20px; }
+									.m_cs_address dt																							{ width:100%; }
+									.m_cs_address dd																							{ width:100%;  margin-top:5px; font-family: 'GmarketSansLight';  }
+
+
+
+
+							.m_cs_map																												{ width:100%; height:300px; background-size:910px; margin-top:40px; }	
+
+
+	}
+	@media only screen and (min-width:768px) and (max-width:1023px) {		/* 테블릿() iPad Portrait */
+		/* ----------------------------------------------------------------------------- */
+		/* LAYOUT */
+		/* ----------------------------------------------------------------------------- */
+			/* 영문 */
+				.m_ttit																																				{ font-size:40px;  }
+
+		/* ----------------------------------------------------------------------------- */
+		/* 메인비주얼 */
+		/* ----------------------------------------------------------------------------- */
+			.m_visual_wrap																										{ height:600px; min-height:0; }
+				/* .mv_bg2 .mv_text_wrap																					{ top:16%; } */
+								.mv_etxt																								{ letter-spacing:2px;  }
+								.mv_ttit																								{ font-size:46px; margin:25px 0; }
+								.mv_ttxt span																						{ font-size:16px;  }
+
+								.mv_cert_text																						{ display:block; text-align:center; width:100%; }
+									.mv_cert_ttit																					{ margin:5px 0 10px 0; }
+									.mv_cert_ttit span																			{ font-size:30px; }
+									.mv_cert_ttit b																				{ font-size:30px; }
+								.mv_cert_img																						{ width:450px; max-width:100%;  margin:10px auto 0 auto; }
+								.mv_cert_img img.mv_cert_imgp													{ display:none; }
+								.mv_cert_img img.mv_cert_imgm													{ display:block; }
+
+				.mv_util_wrap																									{ width:100%; }
+						.mv_page_btn																							{ width:60px; margin:0 2px; }
+					.mv_move_btn																								{ margin:0 7px; }
+					.mv_contoll_btn																								{ margin:0 0 0 7px; }
+
+					.mv_lawyer .mv_text_core																	{ max-width:calc(100% - 300px); }
+					.mv_lawyer_img																					{ width:400px; right: 0%;}
+
+				.mv_scroll_wrap																									{ display:none; }
+
+		/* ----------------------------------------------------------------------------- */
+		/* 카운터 */
+		/* ----------------------------------------------------------------------------- */
+				.m_f1_core																															{ margin:70px auto; }
+							.m_count_ttit																											{ font-size:30px; }
+							.m_count_ttxt																										{ font-size:17px; margin:25px 0 50px 0; }
+							.mc_item_wrap																										{ width:100%; }
+							.m_count1																												{ margin-bottom:30px; }
+									.mc_stit																											{ font-size:30px; }
+									.mc_stit_bar span																							{ width:calc(50% - 120px); }
+
+								.mc_info_wrap																									{ margin:20px 0 0 0;  }
+										.mc_info_subj																								{ font-size:16px; line-height:130%; margin:15px 0 10px 0; }
+									.mc_info_number																							{ font-size:36px; letter-spacing:-1px;  }
+									.mc_info_number span																					{ font-size:18px; margin:0 0 0 -5px; }
+	
+		/* ----------------------------------------------------------------------------- */
+		/* 성공사례 */
+		/* ----------------------------------------------------------------------------- */
+			.m_f2_wrap::after																													{ font-size:11.5vw;}
+				.m_f2_core																															{ margin:70px auto;  }
+			
+			/* 상단 */
+				.m_success_top																													{ width:100%; }
+			
+				/* 타이틀 */
+						.m_success_ttit																											{ margin:30px 0 10px 0; }
+
+				/* 검색 */
+					.ms_sch_wrap																												{ margin:25px 0; }
+						.ms_sch_core																												{ margin:15px 10px; }
+							.ms_sch_write input																								{ padding:0; font-size:14px;  }
+
+				/* 키워드 */
+					.ms_keyword_wrap																										{ font-size:14px; }
+							.ms_keyword_dd a																								{ margin:0 5px 5px 0; }
+
+				/* 더보기 */
+					.m_more_btn.ms_more_btn																						{ margin-top:0; position:absolute; top:0; right:0; }
+
+			/* 본문 */
+				.m_success_cont																												{ width:100%; margin-top:50px; }
+
+				/* 상단 글 */
+					.ms_summary_wrap																										{ font-size:30px;  }
+
+				/* 탭버튼 */
+					.ms_tab_wrap																												{ margin:30px 0 15px 0; }
+
+				/* 슬라이드 */
+										.ms_text_core																							{ margin-bottom:20px; }
+							.ms_setting_wrap																									{ margin-top:50px; }
+
+		/* ----------------------------------------------------------------------------- */
+		/* 회사소개 */
+		/* ----------------------------------------------------------------------------- */
+					.mi_top_wrap																															{ margin:70px auto 100px auto; }
+						.mi_ttit																																{ margin:20px 0 30px 0; }
+						.mi_ttit span																														{ font-size:40px; }
+						.mi_ttxt span																														{ font-size:17px; }
+
+						.m_info_btn																														{ display:none; }
+						.mi_card_wrap																													{ position:relative; height:400px; }
+						.m_info_item:hover .mi_card_wrap																				{ height:400px; }
+							.mi_card_core																												{ position:relative; top:50%; transform:translateY(-50%); }
+								.mi_card_top																												{ margin:0 15px;  }
+									.mi_card_ttit																											{ font-size:34px; }
+									.mi_card_ttxt																											{ font-size:17px; }
+									.mi_card_txt																											{ margin:40px 10px 0 10px; height:100px;  }
+									.mi_card_more																										{ width:50px; height:50px; background-size:15px; }
+
+		/* ----------------------------------------------------------------------------- */
+		/* 변호사소개 */
+		/* ----------------------------------------------------------------------------- */
+			.m_f4_wrap::after																															{ bottom:-1%;  }
+				.m_f4_core																																	{ margin:70px auto; }
+					.m_lawyer_wrap																													{ padding-bottom:0; }
+						.m_lawyer_core																													{ display:block; }
+							.ml_top_wrap																													{ margin-top:0; }
+								.ml_ttit																														{ font-size:54px; }
+								.ml_ttxt																														{ margin:40px 0 70px 0; }
+
+								.ml_more_btn																											{ position:absolute; top:0; right:0; }
+
+								.ml_summary_wrap span																							{ font-size:24px; }
+
+							.ml_cont_wrap																												{ width:400px; margin-left:auto; }
+								.ml_info_wrap																											{ margin-top:30px; }
+									.ml_name_wrap strong																							{ font-size:40px;  }
+									.ml_name_wrap span																							{ font-size:20px; margin:8px 0 0 5px; }
+										.ml_list																												{ margin-top:30px; }
+										.ml_list li																												{ font-size:16px; }
+
+						.m_lawyer_img																													{ bottom:0; left:-10%; transform:translateX(0); width:90%; max-width:400px; margin-left:0; height:700px; }
+	
+		/* ----------------------------------------------------------------------------- */
+		/* 의뢰인후기 */
+		/* ----------------------------------------------------------------------------- */
+				.m_f5_core																													{ margin:70px auto; }
+						.mr_top_wrap																									{ margin-bottom:50px; }
+								.mr_ttit																										{ margin:30px 0 10px 0; }
+									.mr_text_wrap																						{ padding:25px 0; }
+										.mr_subj_wrap																					{ font-size:18px;  }
+										.mr_date_wrap																					{ font-size:14px; margin-top:10px; }
+
+								.mr_util_wrap																							{ display:flex; flex-wrap:wrap; justify-content:space-between; position:relative; width:100px; height:50px; margin:50px auto 0 auto;  }
+									.mr_move_btn																						{ border-radius:0; width:calc(50% - 1px); height:100%; position:relative; top:0;  }
+									.mr_prev_btn																							{ left:0;}
+									.mr_next_btn																							{ right:0; }
+
+		/* ----------------------------------------------------------------------------- */
+		/* 상담 */
+		/* ----------------------------------------------------------------------------- */
+			.m_f6_wrap::after																													{ height:calc(100% - 910px);  }
+				.m_f6_core																															{ padding-bottom:70px; }
+
+			/* 실시간상담 */
+				.m_inquiry_wrap																												{ width:100%; }
+				.m_inquiry_wrap::after																										{ border-radius: 0;}
+					.m_inquiry_core																												{ margin:70px 0; }
+						.m_inquiry_top .m_ttxt																								{ margin:10px 0x 40px 0; }
+											textarea.m_inquiry																				{ height:100px;  }
+
+
+			/* 온라인상담 */
+				.m_online_wrap																													{ width:100%; }
+						.m_online_top																											{ margin:70px 0; }
+							.mo_tit_wrap																											{ margin-right:0; }
+								.mo_ttit																												{ margin:30px 0 10px 0; }
+									.m_online_btn																								{ margin:15px 25px; }
+
+		/* ----------------------------------------------------------------------------- */
+		/* 고객센터 */
+		/* ----------------------------------------------------------------------------- */
+			.m_f7_wrap::before																												{ top:-10%; font-size:70px;  }
+				.m_f7_core																															{ padding-bottom:0; width:100%; }
+						.m_cs_top																													{ width:90%; margin:0 auto;  }
+						.m_cs_cont																													{ margin-top:30px; }
+							.m_cs_view																												{ width:90%; margin:0 auto;  }
+									.m_cs_inner																									{ background-size:40px; }
+										.m_cs_dl																										{ margin:10px 0 10px 60px; }
+												.m_cs_tel																							{ font-size:24px; margin-top:0; margin-bottom:3px; }
+
+							.m_cs_map																												{ width:100%; height:400px; margin-top:60px; }	
+	
+	}
+	@media only screen and (min-width:1024px) and (max-width:1139px) {		/* 테블릿() iPad LandSpace */
+		/* ----------------------------------------------------------------------------- */
+		/* LAYOUT */
+		/* ----------------------------------------------------------------------------- */
+			/* 영문 */
+				.m_ttit																																				{ font-size:46px;  }
+
+		/* ----------------------------------------------------------------------------- */
+		/* 메인비주얼 */
+		/* ----------------------------------------------------------------------------- */
+			.m_visual_wrap																										{ height:700px; min-height:0; }
+				/* .mv_bg2 .mv_text_wrap																					{ top:15%; } */
+								.mv_ttit																								{ font-size:56px; margin:25px 0; }
+								.mv_ttxt span																						{ font-size:17px;  }
+
+
+								.mv_cert_text																						{ display:block; text-align:center; width:100%; }
+									.mv_cert_ttit																					{ margin:5px 0 10px 0; }
+									.mv_cert_ttit span																			{ font-size:42px; }
+									.mv_cert_ttit b																				{ font-size:42px; }
+								.mv_cert_img																						{ width:600px; margin:10px auto 0 auto; }
+								.mv_cert_img img.mv_cert_imgp													{ display:none; }
+								.mv_cert_img img.mv_cert_imgm													{ display:block; }
+
+					.mv_lawyer .mv_text_core																	{ max-width:calc(100% - 400px); }
+					.mv_lawyer_img																					{ width:600px;  right: 0%;}
+
+				.mv_scroll_wrap																									{ left:-5%; }
+
+		/* ----------------------------------------------------------------------------- */
+		/* 카운터 */
+		/* ----------------------------------------------------------------------------- */
+							.m_count_ttit																											{ font-size:40px; }
+							.mc_item_wrap																										{ width:calc(50% - 30px); }
+									.mc_stit																											{ font-size:30px; }
+									.mc_stit_bar span																							{ width:calc(50% - 120px); }
+
+								.mc_info_wrap																									{ margin:40px 0 0 0;  }
+										.mc_info_subj																								{ font-size:16px; line-height:130%; margin:15px 0 10px 0; }
+									.mc_info_number																							{ font-size:36px; letter-spacing:-1px;  }
+									.mc_info_number span																					{ font-size:18px; margin:0 0 0 -5px; }
+
+		/* ----------------------------------------------------------------------------- */
+		/* 성공사례 */
+		/* ----------------------------------------------------------------------------- */
+				.m_f2_core																															{ margin:100px auto;  }
+			
+			/* 상단 */
+				.m_success_top																													{ width:100%; }
+
+				/* 더보기 */
+					.m_more_btn.ms_more_btn																						{ margin-top:0; position:absolute; top:0; right:0; }
+
+			/* 본문 */
+				.m_success_cont																												{ width:100%; margin-top:50px; }
+
+				/* 상단 글 */
+					.ms_summary_wrap																										{ font-size:34px;  }
+
+				/* 탭버튼 */
+					.ms_tab_wrap																												{ margin:50px 0 20px 0; }
+
+				/* 슬라이드 */
+							.ms_setting_wrap																									{ margin-top:50px; }
+
+		/* ----------------------------------------------------------------------------- */
+		/* 회사소개 */
+		/* ----------------------------------------------------------------------------- */
+					.mi_top_wrap																															{ margin:100px auto 150px auto; }
+						.mi_ttit span																														{ font-size:44px; }
+						.m_info_btn																														{ display:none; }
+						.mi_card_wrap																													{ position:relative; height:400px; }
+						.m_info_item:hover .mi_card_wrap																				{ height:400px; }
+							.mi_card_core																												{ position:relative; top:50%; transform:translateY(-50%); }
+								.mi_card_top																												{ margin:0 15px;  }
+									.mi_card_ttit																											{ font-size:34px; }
+									.mi_card_ttxt																											{ font-size:17px; }
+									.mi_card_txt																											{ margin:40px 10px 0 10px; height:100px;  }
+									.mi_card_more																										{ width:50px; height:50px; background-size:15px; }
+
+		/* ----------------------------------------------------------------------------- */
+		/* 변호사소개 */
+		/* ----------------------------------------------------------------------------- */
+			.m_f4_wrap::after																															{ bottom:-1%;  }
+				.m_f4_core																																	{ margin:100px auto; }
+					.m_lawyer_wrap																													{ padding-bottom:0; }
+						.m_lawyer_core																													{ display:block; }
+							.ml_top_wrap																													{ margin-top:0; }
+								.ml_ttit																														{ font-size:54px; }
+								.ml_ttxt																														{ margin:30px 0 70px 0; }
+
+								.ml_more_btn																											{ position:absolute; top:10px; right:0; }
+
+							.ml_cont_wrap																												{ width:520px; margin-left:auto; }
+								.ml_info_wrap																											{ margin-top:50px; }
+
+						.m_lawyer_img																													{ bottom:0; left:3%; transform:translateX(3%); width:90%; max-width:400px; margin-left:0; height:700px; }
+
+		/* ----------------------------------------------------------------------------- */
+		/* 의뢰인후기 */
+		/* ----------------------------------------------------------------------------- */
+				.m_f5_core																													{ margin:100px auto; }
+						.mr_top_wrap																									{ margin-bottom:50px; }
+								.mr_ttit																										{ margin:30px 0 10px 0; }
+
+									.mr_move_btn																						{ width:50px; height:50px; }
+									.mr_prev_btn																							{ left:-25px;}
+									.mr_next_btn																							{ right:-25px; }
+
+		/* ----------------------------------------------------------------------------- */
+		/* 상담 */
+		/* ----------------------------------------------------------------------------- */
+			.m_f6_wrap::after																													{ height:calc(100% - 300px);  }
+				.m_f6_core																															{ padding-bottom:100px; }
+
+			/* 실시간상담 */
+				.m_inquiry_wrap																												{ width:calc(50% - 50px);}
+				.m_inquiry_wrap::after																										{ right:-50px; border-radius:0 50px 50px 0; }
+					.m_inquiry_core																												{ margin:100px 0; }
+									.m_inquiry_dl2																								{ width:100%; }
+			/* 온라인상담 */
+				.m_inquiry_wrap																												{ width:50%; }
+						.m_online_top																											{ margin:50px 0 70px 0; }
+							.mo_tit_wrap																											{ margin-right:0; }
+								.mo_ttit																												{ margin:30px 0 10px 0; }
+									.m_online_btn																								{ margin:25px 0; }
+										.mo_subj																										{ width:calc(100% - 160px);  }
+										.mo_type																									{ width:70px; }
+
+		/* ----------------------------------------------------------------------------- */
+		/* 고객센터 */
+		/* ----------------------------------------------------------------------------- */
+			.m_f7_wrap::before																												{ top:-15%; font-size:100px;  }
+				.m_f7_core																															{ padding-bottom:70px; }
+						.m_cs_cont																													{ margin-top:30px; }
+							.m_cs_view																												{ width:400px; }
+									.m_cs_inner																									{ background-size:40px; }
+										.m_cs_dl																										{ margin:3px 0 0 60px; }
+											.m_cs_dt																									{ width:90px; }
+											.m_cs_dd																								{ width:100%; }
+												.m_cs_tel																							{ font-size:24px; margin-top:0;  }
+
+
+							.m_cs_map																												{ width:calc(100% - 450px); }	
+	
+	}
+	@media only screen and (min-width:1140px) and (max-width:1400px) {		/* 작은 PC */
+		/* ----------------------------------------------------------------------------- */
+		/* LAYOUT */
+		/* ----------------------------------------------------------------------------- */
+			/* 영문 */
+				.m_ttit																																				{ font-size:46px;  }
+
+		/* ----------------------------------------------------------------------------- */
+		/* 메인비주얼 */
+		/* ----------------------------------------------------------------------------- */
+				/* .mv_bg2 .mv_text_wrap																					{ top:15%; } */
+								.mv_cert_text																						{ width:100%; text-align:center; }
+									.mv_cert_ttit																					{ margin:15px 0 30px 0; }
+								.mv_cert_img																						{ width:600px; margin:20px auto 0 auto;  }
+								.mv_cert_img img.mv_cert_imgp													{ display:none; }
+								.mv_cert_img img.mv_cert_imgm													{ display:block; }
+
+					.mv_lawyer .mv_text_core																	{ max-width:calc(100% - 400px); }
+					.mv_lawyer_img																					{ width:600px;  right: 0%;}
+
+		/* ----------------------------------------------------------------------------- */
+		/* 카운터 */
+		/* ----------------------------------------------------------------------------- */
+							.mc_item_wrap																										{ width:calc(50% - 30px); }
+								.mc_info_wrap																									{ margin:40px 0 0 0;  }
+									.mc_info_number																							{ font-size:40px; letter-spacing:-1px;  }
+									.mc_info_number span																					{ font-size:19px; margin:0 0 0 -5px; }
+
+		/* ----------------------------------------------------------------------------- */
+		/* 성공사례 */
+		/* ----------------------------------------------------------------------------- */
+				.m_f2_core																															{ margin:120px auto;  }
+			
+			/* 상단 */
+				.m_success_top																													{ width:400px; }
+			
+			/* 본문 */
+				.m_success_cont																												{ width:calc(100% - 450px); }
+
+				/* 상단 글 */
+					.ms_summary_wrap																										{ font-size:34px;  }
+
+				/* 탭버튼 */
+					.ms_tab_wrap																												{ margin:50px 0 20px 0; }
+
+				/* 슬라이드 */
+							.ms_setting_wrap																									{ margin-top:50px; }
+	
+		/* ----------------------------------------------------------------------------- */
+		/* 회사소개 */
+		/* ----------------------------------------------------------------------------- */
+					.mi_top_wrap																															{ margin:130px auto 180px auto; }
+						.m_info_btn																														{ display:none; }
+						.mi_card_wrap																													{ position:relative; height:450px; }
+						.m_info_item:hover .mi_card_wrap																				{ height:450px; }
+							.mi_card_core																												{ position:relative; top:50%; transform:translateY(-50%); }
+								.mi_card_top																												{ margin:0 15px;  }
+									.mi_card_ttit																											{ font-size:34px; }
+									.mi_card_txt																											{ margin:40px 10px 0 10px; height:130px;  }
+
+		/* ----------------------------------------------------------------------------- */
+		/* 변호사소개 */
+		/* ----------------------------------------------------------------------------- */
+			.m_f4_wrap::after																															{ bottom:-1%;  }
+				.m_f4_core																																	{ margin:120px auto; }
+							.ml_top_wrap																													{ margin-top:0; }
+
+							.ml_cont_wrap																												{ width:520px; margin-left:auto; }
+								.ml_info_wrap																											{ margin-top:50px; }
+
+							.m_lawyer_img																												{ width:400px; margin-left:-170px; }
+
+		/* ----------------------------------------------------------------------------- */
+		/* 의뢰인후기 */
+		/* ----------------------------------------------------------------------------- */
+				.m_f5_core																													{ margin:120px auto; }
+									.mr_move_btn																						{ width:50px; height:50px; }
+									.mr_prev_btn																							{ left:-25px;}
+									.mr_next_btn																							{ right:-25px; }
+
+		/* ----------------------------------------------------------------------------- */
+		/* 상담 */
+		/* ----------------------------------------------------------------------------- */
+			.m_f6_wrap::after																													{ height:calc(100% - 300px);  }
+				.m_f6_core																															{ padding-bottom:100px; }
+
+			/* 실시간상담 */
+				.m_inquiry_wrap																												{ width:calc(50% - 50px);}
+				.m_inquiry_wrap::after																										{ right:-50px; border-radius:0 50px 50px 0; }
+					.m_inquiry_core																												{ margin:100px 0; }
+									.m_inquiry_dl2																								{ width:100%; }
+			/* 온라인상담 */
+				.m_inquiry_wrap																												{ width:50%; }
+						.m_online_top																											{ margin:50px 0 70px 0; }
+							.mo_tit_wrap																											{ margin-right:0; }
+								.mo_ttit																												{ margin:30px 0 10px 0; }
+									.m_online_btn																								{ margin:25px 0; }
+										.mo_subj																										{ width:calc(100% - 160px);  }
+										.mo_type																									{ width:70px; }
+
+		/* ----------------------------------------------------------------------------- */
+		/* 고객센터 */
+		/* ----------------------------------------------------------------------------- */
+			.m_f7_wrap::before																												{ top:-15%; font-size:100px;  }
+				.m_f7_core																															{ padding-bottom:70px; }
+						.m_cs_cont																													{ margin-top:30px; }
+							.m_cs_view																												{ width:450px; }
+									.m_cs_inner																									{ background-size:40px; }
+										.m_cs_dl																										{ margin:10px 0 10px 60px; }
+												.m_cs_tel																							{ font-size:24px; margin-top:0;  }
+
+
+							.m_cs_map																												{ width:calc(100% - 500px); }	
+	}
+	@media only screen and (min-width:1401px) and (max-width:1600px) {		/* 작은 PC */	
+		/* ----------------------------------------------------------------------------- */
+		/* 메인비주얼 */
+		/* ----------------------------------------------------------------------------- */
+								/* .mv_cert_img																						{ width:calc(100% - 750px);  } */
+						.mv_cert_text																						{  width:calc(100% - 600px); }
+						.mv_cert_img																						{ width:600px; }
+
+					.mv_lawyer .mv_text_core																	{ max-width:calc(100% - 500px); }
+					.mv_lawyer_img																					{ width:600px; right: 5%;}
+		/* ----------------------------------------------------------------------------- */
+		/* 카운터 */
+		/* ----------------------------------------------------------------------------- */
+							.mc_item_wrap																										{ width:calc(50% - 50px); }
+								.mc_info_wrap																									{ margin:40px 20px 0 20px;  }
+
+		/* ----------------------------------------------------------------------------- */
+		/* 성공사례 */
+		/* ----------------------------------------------------------------------------- */
+			/* 본문 */
+				.m_success_cont																												{ width:calc(100% - 550px); }
+
+		/* ----------------------------------------------------------------------------- */
+		/* 회사소개 */
+		/* ----------------------------------------------------------------------------- */
+									.mi_card_ttit																											{ font-size:34px; }
+									.mi_card_txt																											{ margin:50px 10px 20px 10px; }
+	
+		/* ----------------------------------------------------------------------------- */
+		/* 변호사소개 */
+		/* ----------------------------------------------------------------------------- */
+				.m_f4_core																																	{ margin:150px auto 120px auto; }
+	}
+
+	@media only screen and (min-width:1140px) {								/* PC */
+
+	}
+
+	@media only screen and (min-width:1401px) {								/* PC */
+		/* ----------------------------------------------------------------------------- */
+		/* 회사소개 */
+		/* ----------------------------------------------------------------------------- */
+			.m_info_view .owl-stage-outer																							{ overflow:visible !important; }
+			.m_info_view .owl-stage																									{ display:flex; flex-wrap:wrap; justify-content:space-between; width:100% !important;  }
+			.m_info_view .owl-item																									{ width:20% !important; }
+
+	}

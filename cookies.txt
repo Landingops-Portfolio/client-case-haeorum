@@ -1,0 +1,4 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+www.xn--iw2bpc90jv6n8it.com	TRUE	/	FALSE	1999999999	PHPSESSID	b56806b083d3e301c28a4b54d0a58704
+
